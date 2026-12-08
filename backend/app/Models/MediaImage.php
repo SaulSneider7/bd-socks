@@ -16,7 +16,7 @@ class MediaImage extends Model
         'branding' => 'Logo de la página',
     ];
 
-    protected $fillable = ['section', 'slot', 'path', 'alt', 'sort_order', 'is_active'];
+    protected $fillable = ['section', 'slot', 'path', 'alt', 'sort_order', 'is_active', 'link_url', 'mobile_path'];
 
     protected function casts(): array
     {

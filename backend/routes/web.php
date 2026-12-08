@@ -11,4 +11,4 @@ Route::get('/{path?}', function () {
     return is_file($index)
         ? response()->file($index, ['Cache-Control' => 'no-cache'])
         : redirect('/admin');
-})->where('path', 'catalogo');
+})->where('path', 'catalogo|ayuda');

@@ -1,3 +1,4 @@
+import SiteText from '../content/SiteText';
 import { useState } from 'react';
 import { useContent } from '../content/ContentContext';
 import { Link, useLocation, useNavigate } from 'react-router-dom';
@@ -12,11 +13,12 @@ const Navbar = ({ cartCount, setIsCartOpen }: { cartCount: number, setIsCartOpen
   const navigate = useNavigate();
 
   const navLinks = [
-    { name: 'Inicio', path: '/' },
-    { name: 'Catálogo', path: '/catalogo' },
-    { name: 'Nosotros', path: '/#about' },
-    { name: 'Galería', path: '/#gallery' },
-    { name: 'Tiendas', path: '/#locations' },
+    { name: 'Navbar.text_1', path: '/' },
+    { name: 'Navbar.text_2', path: '/catalogo' },
+    { name: 'Navbar.text_3', path: '/#about' },
+    { name: 'Navbar.text_4', path: '/#gallery' },
+    { name: 'Navbar.text_5', path: '/#locations' },
+    { name: 'Footer.help_link', path: '/ayuda' },
   ];
 
   const handleNav = (path: string) => {
@@ -55,7 +57,7 @@ const Navbar = ({ cartCount, setIsCartOpen }: { cartCount: number, setIsCartOpen
         </Link>
 
         {/* Desktop Nav */}
-        <div className="hidden md:flex items-center space-x-8">
+        <div className="hidden lg:flex items-center gap-5 xl:gap-8">
           {navLinks.map(link => (
             <Link
               key={link.path}
@@ -73,7 +75,7 @@ const Navbar = ({ cartCount, setIsCartOpen }: { cartCount: number, setIsCartOpen
               className={`text-sm uppercase tracking-widest transition-colors hover:text-[#4A5D4E] ${location.pathname === link.path ? 'font-bold underline underline-offset-8 text-[#4A5D4E]' : 'text-[#1A1A1A]/70'
                 }`}
             >
-              {link.name}
+              {<SiteText id={link.name} />}
             </Link>
           ))}
         </div>
@@ -91,7 +93,7 @@ const Navbar = ({ cartCount, setIsCartOpen }: { cartCount: number, setIsCartOpen
             )}
           </button>
           <button
-            className="md:hidden p-2 text-[#1A1A1A]"
+            className="lg:hidden p-2 text-[#1A1A1A]"
             onClick={() => setIsMenuOpen(!isMenuOpen)}
           >
             <FontAwesomeIcon icon={isMenuOpen ? faXmark : faBars} className="w-6 h-6" />
@@ -106,7 +108,7 @@ const Navbar = ({ cartCount, setIsCartOpen }: { cartCount: number, setIsCartOpen
             initial={{ opacity: 0, y: -20 }}
             animate={{ opacity: 1, y: 0 }}
             exit={{ opacity: 0, y: -20 }}
-            className="fixed inset-0 z-40 bg-white pt-24 px-6 flex flex-col space-y-6"
+            className="fixed inset-0 z-40 bg-white pt-24 pb-8 px-6 flex flex-col space-y-6 overflow-y-auto"
           >
             {navLinks.map(link => (
               <button
@@ -114,7 +116,7 @@ const Navbar = ({ cartCount, setIsCartOpen }: { cartCount: number, setIsCartOpen
                 onClick={() => handleNav(link.path)}
                 className="text-2xl font-serif text-left border-b border-[#1A1A1A]/5 pb-4 text-[#1A1A1A]"
               >
-                {link.name}
+                {<SiteText id={link.name} />}
               </button>
             ))}
           </motion.div>

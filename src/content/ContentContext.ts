@@ -19,9 +19,10 @@ export interface StoreLocation {
 }
 
 export interface SiteContent {
+  texts?: Record<string, string>;
   products: Product[];
   heroSlides: { id: number; src: string; alt: string }[];
-  images: Record<string, { src: string; alt: string }>;
+  images: Record<string, { src: string; alt: string; link_url?: string | null; mobile_src?: string | null }>;
   locations: StoreLocation[];
   mainLocation: StoreLocation | null;
 }

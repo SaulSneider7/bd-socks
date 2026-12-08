@@ -1,22 +1,25 @@
+> **Actualizacion de la tienda existente en cPanel:** usa [ACTUALIZAR-BDECOSTORE.md](ACTUALIZAR-BDECOSTORE.md), con las rutas reales y CRON sin terminal. No uses el SQL ni los ZIP de instalacion inicial para actualizar.
+
 # Banner de campaña
 
-En el panel, abre **Banner de campaña**. Sube una imagen horizontal y pulsa **Guardar banner**. Se muestra en el inicio, debajo del menú y encima del hero, a todo el ancho de la página. Es una sola imagen, sin carrusel. Una carga nueva reemplaza la selección anterior.
+En el panel, abre **Banner de campaña** y pulsa **Guardar banner** después de modificarlo.
 
-- Formatos: JPG, PNG o WebP, hasta 5 MB.
-- Tamaño sugerido: 1920 × 480 px. No es obligatorio: se respeta la proporción original y no se recorta la imagen en móviles.
-- La descripción es opcional y sirve como texto alternativo accesible.
-- Desactiva **Mostrar banner en la página** para ocultarlo al terminar una campaña.
-- Sin imagen o con el banner desactivado, la sección no ocupa espacio.
-- La vista previa aparece al seleccionar el archivo, antes de subirlo. Pulsa **Guardar banner** para enviar la imagen. La página se recarga y confirma **Banner guardado correctamente**. Si hay un error, se muestra en el formulario; vuelve a seleccionar el archivo antes de reintentar.
+- Imagen principal: JPG, PNG o WebP de hasta 5 MB. Recomendado: 1920 × 480 px.
+- **Enlace al hacer clic**: dirección completa HTTP/HTTPS, opcional. Se abre en la misma pestaña. Vacía el campo para quitar el enlace.
+- En móviles, el banner principal tiene una altura mínima de 200 px y se amplía con recorte centrado. Mantén el contenido importante en el centro.
+- **Imagen para móviles**: opcional, recomendado 800 × 600 px, hasta 5 MB. En pantallas menores a 768 px sustituye a la principal y se muestra completa, sin recortar. Puedes quitarla con la casilla del panel.
+- En escritorio se conserva la proporción original de la imagen principal.
+- La descripción sirve como texto alternativo y nombre accesible del enlace.
+- Desactiva **Mostrar banner en la página** para ocultarlo. Sin imagen o desactivado, no ocupa espacio.
 
-## Actualizar el hosting sin terminal
+## Actualizar el hosting
 
-La actualización está en `deployment/updates/banner-campana.zip`. Haz primero una copia de los archivos actuales.
+La actualización de enlace e imagen móvil requiere la nueva migración. El ZIP antiguo `banner-campana.zip` no incluye estas mejoras.
 
-1. Sube el ZIP a la carpeta principal de la cuenta de cPanel, donde están **bd-socks-app** y **public_html**.
-2. Extráelo allí y permite reemplazar los archivos incluidos. Contiene ambas carpetas, con únicamente el código modificado y los nuevos archivos compilados de React.
-3. No cambia `.env`, contraseñas, base de datos, dependencias ni imágenes subidas. **No hay que importar SQL ni ejecutar migraciones**: el banner utiliza la tabla `media_images` existente y crea su registro cuando guardas la primera imagen.
-4. Abre `/admin/campaign-banner`, sube la imagen, guarda y recarga la página de inicio. Si el navegador conserva la página anterior, recarga con Ctrl+F5.
-5. Si el dominio usa otra carpeta pública, extrae primero en una carpeta temporal privada y copia el contenido de `public_html` a la raíz pública real; copia también los archivos de `bd-socks-app` a la carpeta privada correspondiente.
+1. Respalda los archivos y la base de datos.
+2. Sube los archivos modificados de `backend/app` y `backend/resources/views/filament/pages/campaign-banner.blade.php` a la carpeta privada de Laravel.
+3. Sube `backend/database/migrations/2026_12_03_000001_add_banner_options_to_media_images.php` y ejecuta `php artisan migrate --force` desde la carpeta de Laravel. Después ejecuta `php artisan optimize:clear`.
+4. Compila desde la raíz con `npm run build` y sube el contenido de `dist` a la carpeta pública, conservando `index.php`, `.htaccess` y las imágenes subidas.
+5. Abre `/admin/campaign-banner`, configura el enlace y comprueba el inicio en escritorio y móvil.
 
-Este ZIP actualiza la entrega inicial preparada en esta conversación. Si todavía no publicaste la web, instala primero los paquetes completos y luego aplica esta actualización. No reemplaces una carpeta completa borrando su contenido: combina los archivos incluidos para conservar `.env`, `vendor` e imágenes.
+La migración añade campos opcionales a `media_images`; conserva los banners y las imágenes existentes. No importes el SQL de instalación inicial sobre la base de producción.

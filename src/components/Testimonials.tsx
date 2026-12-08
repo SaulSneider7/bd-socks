@@ -1,36 +1,37 @@
+import SiteText from '../content/SiteText';
 import { useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 
 const testimonials = [
   {
-    name: "Carlos R.",
-    text: "Me encantaron . La suavidad es increible y despues de varias lavadas siguen como nuevos.",
-    role: "Cliente Verificado",
-    city: "Lima"
+    name: "Testimonials.text_6",
+    text: "Testimonials.text_7",
+    role: "Testimonials.text_8",
+    city: "Testimonials.text_9"
   },
   {
-    name: "Andrea M.",
-    text: "Compre estos calcetines para mi amiga y quedo feliz.",
-    role: "Cliente Verificado",
-    city: "Miraflores"
+    name: "Testimonials.text_10",
+    text: "Testimonials.text_11",
+    role: "Testimonials.text_12",
+    city: "Testimonials.text_13"
   },
   {
-    name: "Ricardo G.",
-    text: "Buscaba calcetines de buena calidad para el día a día y estas superaron mis expectativas. No se bajan y el ajuste es perfecto.",
-    role: "Ejecutivo",
-    city: "San Isidro"
+    name: "Testimonials.text_14",
+    text: "Testimonials.text_15",
+    role: "Testimonials.text_16",
+    city: "Testimonials.text_17"
   },
   {
-    name: "Lucía F.",
-    text: "Super comodos. Comprare más muy pronto.",
-    role: "Cliente Verificado",
-    city: "Surco"
+    name: "Testimonials.text_18",
+    text: "Testimonials.text_19",
+    role: "Testimonials.text_20",
+    city: "Testimonials.text_21"
   },
   {
-    name: "Mateo S.",
-    text: "Ideales para regalo. El empaque y la calidad de los calcetines demuestran que cuidan cada detalle.",
-    role: "Cliente Verificado",
-    city: "La Molina"
+    name: "Testimonials.text_22",
+    text: "Testimonials.text_23",
+    role: "Testimonials.text_24",
+    city: "Testimonials.text_25"
   }
 ];
 
@@ -46,12 +47,9 @@ const Testimonials = () => {
 
         {/* Encabezado SEO */}
         <div className="text-center mb-16">
-          <h2 className="text-4xl md:text-6xl font-serif italic mb-6">
-            La Experiencia <span className="text-[#C5A059]">BD SOCKS</span>
+          <h2 className="text-4xl md:text-6xl font-serif italic mb-6"><SiteText id="Testimonials.text_1" /> <span className="text-[#C5A059]"><SiteText id="Testimonials.text_2" /></span>
           </h2>
-          <p className="text-white/60 uppercase tracking-[0.2em] text-xs font-bold">
-            Lo que dicen de nuestros calcetines
-          </p>
+          <p className="text-white/60 uppercase tracking-[0.2em] text-xs font-bold"><SiteText id="Testimonials.text_3" /></p>
         </div>
 
         <div className="relative">
@@ -70,22 +68,21 @@ const Testimonials = () => {
               >
                 {/* Microdatos para Google */}
                 <div itemProp="itemReviewed" itemScope itemType="https://schema.org/Product" className="hidden">
-                  <span itemProp="name">Medias Premium BD SOCKS</span>
+                  <span itemProp="name"><SiteText id="Testimonials.text_4" /></span>
                 </div>
 
                 <span className="text-6xl font-serif text-[#C5A059]/30 leading-none" aria-hidden="true">“</span>
                 <blockquote className="text-2xl md:text-3xl font-serif italic mb-10 leading-snug px-4 md:px-12">
-                  <span itemProp="reviewBody">{testimonials[current].text}</span>
+                  <span itemProp="reviewBody"><SiteText id={testimonials[current].text} /></span>
                 </blockquote>
 
                 <div className="flex flex-col items-center" itemProp="author" itemScope itemType="https://schema.org/Person">
                   <div className="w-1 h-8 bg-[#C5A059] mb-4"></div>
                   <p className="font-bold text-sm uppercase tracking-[0.3em]" itemProp="name">
-                    {testimonials[current].name}
+                    <SiteText id={testimonials[current].name} />
                   </p>
                   <p className="text-[10px] text-white/40 uppercase tracking-widest mt-1">
-                    {testimonials[current].role} — {testimonials[current].city}, PE
-                  </p>
+                    <SiteText id={testimonials[current].role} /> — <SiteText id={testimonials[current].city} /><SiteText id="Testimonials.text_5" /></p>
                 </div>
                 {/* CORRECCIÓN AQUÍ: Se cierra como motion.article */}
               </motion.article>

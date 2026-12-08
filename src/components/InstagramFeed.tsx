@@ -1,3 +1,4 @@
+import SiteText from '../content/SiteText';
 import { motion } from "framer-motion";
 import { useContent } from '../content/ContentContext';
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
@@ -30,19 +31,13 @@ const InstagramFeed = () => {
                     <div className="text-center md:text-left">
                         <div className="flex items-center justify-center md:justify-start gap-3 mb-4">
                             <FontAwesomeIcon icon={faInstagram} className="w-8 h-8 text-[#4A5D4E]" aria-hidden="true" />
-                            <span className="text-xs uppercase tracking-[0.4em] text-[#1A1A1A]/40 font-bold">
-                                Comunidad BD SOCKS
-                            </span>
+                            <span className="text-xs uppercase tracking-[0.4em] text-[#1A1A1A]/40 font-bold"><SiteText id="InstagramFeed.text_1" /></span>
                         </div>
 
                         {/* SEO: H2 con intención de búsqueda */}
-                        <h2 id="social-title" className="text-4xl md:text-5xl font-serif text-[#1A1A1A] mb-4">
-                            Estilo y <span className="italic">Tendencia</span> en Calcetines
-                        </h2>
+                        <h2 id="social-title" className="text-4xl md:text-5xl font-serif text-[#1A1A1A] mb-4"><SiteText id="InstagramFeed.text_2" /> <span className="italic"><SiteText id="InstagramFeed.text_3" /></span> <SiteText id="InstagramFeed.text_4" /></h2>
 
-                        <p className="text-[#1A1A1A]/60 max-w-md">
-                            En BD Socks creemos que los pequeños detalles hacen la diferencia. Únete a nuestra comunidad y siéntelo tú mismo.
-                        </p>
+                        <p className="text-[#1A1A1A]/60 max-w-md"><SiteText id="InstagramFeed.text_5" /></p>
                     </div>
 
                     <motion.a
@@ -53,9 +48,7 @@ const InstagramFeed = () => {
                         whileTap={{ scale: 0.95 }}
                         title="Visitar Instagram oficial de BD SOCKS"
                         className="inline-flex items-center gap-3 bg-gradient-to-r from-[#F58529] via-[#E1306C] to-[#833AB4] text-white px-8 py-4 rounded-full font-bold tracking-widest text-xs uppercase shadow-xl shadow-[#E1306C]/30 hover:scale-[1.02] transition-all duration-300 ring-1 ring-white/20"
-                    >
-                        Ver en Instagram
-                        <FontAwesomeIcon icon={faArrowUpRightFromSquare} className="w-4 h-4" />
+                    ><SiteText id="InstagramFeed.text_6" /><FontAwesomeIcon icon={faArrowUpRightFromSquare} className="w-4 h-4" />
                     </motion.a>
                 </div>
 
@@ -83,7 +76,7 @@ const InstagramFeed = () => {
 
                             <div className="absolute inset-0 bg-[#4A5D4E]/20 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center">
                                 <FontAwesomeIcon icon={faInstagram} className="text-white w-8 h-8" aria-hidden="true" />
-                                <span className="sr-only">Ver publicación en Instagram</span>
+                                <span className="sr-only"><SiteText id="InstagramFeed.text_7" /></span>
                             </div>
                         </motion.a>
                     ))}

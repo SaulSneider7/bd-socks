@@ -60,4 +60,32 @@ class CampaignBannerTest extends TestCase
         ])->assertSessionHasErrors('banner_image');
         $this->assertSame(0, MediaImage::count());
     }
+
+    public function test_banner_link_and_mobile_image_can_be_saved_preserved_and_removed(): void
+    {
+        $this->administrator();
+        $this->post('/admin/campaign-banner/save', [
+            'banner_image' => UploadedFile::fake()->image('desktop.jpg', 1920, 480),
+            'mobile_image' => UploadedFile::fake()->image('mobile.jpg', 800, 600),
+            'link_url' => 'https://example.com/catalogo?campaign=navidad', 'is_active' => '1',
+        ])->assertSessionHasNoErrors();
+        $banner = MediaImage::where('section', 'banner')->sole();
+        Storage::disk('public')->assertExists($banner->mobile_path);
+        $api = $this->getJson('/api/content')->json('images')['banner.1'];
+        $this->assertSame($banner->link_url, $api['link_url']);
+        $this->assertSame(Storage::disk('public')->url($banner->mobile_path), $api['mobile_src']);
+        $this->post('/admin/campaign-banner/save', ['alt' => 'Nuevo texto', 'is_active' => '1'])->assertSessionHasNoErrors();
+        $this->assertSame($banner->mobile_path, $banner->fresh()->mobile_path);
+        $this->assertSame($banner->link_url, $banner->fresh()->link_url);
+        foreach (['javascript:alert(1)', 'data:text/html,test', 'ftp://example.com'] as $url) {
+            $this->post('/admin/campaign-banner/save', ['link_url' => $url, 'is_active' => '1'])->assertSessionHasErrors('link_url');
+            $this->assertSame($banner->link_url, $banner->fresh()->link_url);
+        }
+        $this->post('/admin/campaign-banner/save', [
+            'mobile_image' => UploadedFile::fake()->create('document.pdf', 10, 'application/pdf'), 'is_active' => '1',
+        ])->assertSessionHasErrors('mobile_image');
+        $this->post('/admin/campaign-banner/save', ['link_url' => '', 'remove_mobile_image' => '1', 'is_active' => '1'])->assertSessionHasNoErrors();
+        $this->assertNull($banner->fresh()->link_url);
+        $this->assertNull($banner->fresh()->mobile_path);
+    }
 }

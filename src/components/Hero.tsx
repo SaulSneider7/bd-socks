@@ -1,3 +1,4 @@
+import SiteText from '../content/SiteText';
 import { AnimatePresence, motion } from 'framer-motion';
 import { Link } from 'react-router-dom';
 import { useEffect, useState } from 'react';
@@ -28,28 +29,21 @@ const Hero = () => {
           transition={{ duration: 0.8 }}
           viewport={{ once: true }}
         >
-          <span className="text-xs uppercase tracking-[0.4em] text-black/40 font-bold mb-4 block">Premium Quality</span>
-          <h1 className="text-6xl md:text-8xl font-serif leading-[0.9] mb-8">
-            Sofisticación <br />
-            <span className="italic">en cada paso.</span>
+          <span className="text-xs uppercase tracking-[0.4em] text-black/40 font-bold mb-4 block"><SiteText id="Hero.text_1" /></span>
+          <h1 className="text-6xl md:text-8xl font-serif leading-[0.9] mb-8"><SiteText id="Hero.text_2" /> <br />
+            <span className="italic"><SiteText id="Hero.text_3" /></span>
           </h1>
-          <p className="text-lg text-black/60 max-w-md mb-10 leading-relaxed">
-            Calcetines elaborados con algodón orgánico y tejido de alta densidad, bajo estándares internacionales y diseños europeos para ofrecerte una calidad superior.
-          </p>
+          <p className="text-lg text-black/60 max-w-md mb-10 leading-relaxed"><SiteText id="Hero.text_4" /></p>
           <div className="flex flex-wrap gap-4">
             <Link 
               to="/catalogo"
               className="inline-flex bg-[#4A5D4E] text-white px-10 py-4 rounded-full text-sm uppercase tracking-widest hover:bg-[#3D4D40] transition-all items-center group shadow-lg shadow-[#4A5D4E]/20"
-            >
-              Ver Catálogo
-              <FontAwesomeIcon icon={faChevronRight} className="ml-2 w-4 h-4 group-hover:translate-x-1 transition-transform" />
+            ><SiteText id="Hero.text_5" /><FontAwesomeIcon icon={faChevronRight} className="ml-2 w-4 h-4 group-hover:translate-x-1 transition-transform" />
             </Link>
             <button 
               onClick={() => document.getElementById('about')?.scrollIntoView({ behavior: 'smooth' })}
               className="inline-flex border border-[#4A5D4E]/20 text-[#4A5D4E] px-10 py-4 rounded-full text-sm uppercase tracking-widest hover:bg-[#4A5D4E]/5 transition-all items-center"
-            >
-              Nuestra Historia
-            </button>
+            ><SiteText id="Hero.text_6" /></button>
           </div>
         </motion.div>
         <motion.div 
@@ -73,8 +67,8 @@ const Hero = () => {
             />}
           </AnimatePresence>
           {slide && <div className="absolute bottom-8 left-8 bg-white/10 backdrop-blur-md border border-white/20 p-6 rounded-2xl text-white max-w-[240px]">
-            <p className="text-xs uppercase tracking-widest font-bold mb-2">Algodón Orgánico</p>
-            <p className="text-sm italic opacity-80">"Calcetines que combinan comodidad con sostenibilidad"</p>
+            <p className="text-xs uppercase tracking-widest font-bold mb-2"><SiteText id="Hero.text_7" /></p>
+            <p className="text-sm italic opacity-80"><SiteText id="Hero.text_8" /></p>
           </div>}
           <div className="absolute bottom-8 right-8 flex gap-2" aria-label="Seleccionar imagen del hero">
             {heroSlides.map((slide, index) => (

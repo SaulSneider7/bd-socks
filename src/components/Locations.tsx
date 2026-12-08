@@ -1,3 +1,4 @@
+import SiteText from '../content/SiteText';
 import { useContent } from '../content/ContentContext';
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
 import { faMapMarkerAlt } from '@fortawesome/free-solid-svg-icons';
@@ -10,8 +11,8 @@ const Locations = () => {
     <section id="locations" className="py-32 bg-[#F1EFE9] px-6">
       <div className="max-w-7xl mx-auto">
         <div className="text-center mb-20">
-          <span className="text-xs uppercase tracking-[0.4em] text-[#C5A059] font-bold mb-4 block">Encuéntranos</span>
-          <h2 className="text-5xl font-serif text-[#1A1A1A]">Puntos de Venta</h2>
+          <span className="text-xs uppercase tracking-[0.4em] text-[#C5A059] font-bold mb-4 block"><SiteText id="Locations.text_1" /></span>
+          <h2 className="text-5xl font-serif text-[#1A1A1A]"><SiteText id="Locations.text_2" /></h2>
         </div>
 
         <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-8 mb-20">
@@ -35,9 +36,7 @@ const Locations = () => {
                 </div>
 
                 <div className="border-t border-b border-[#4A5D4E]/10 py-5 mb-6 text-center">
-                  <p className="text-[11px] uppercase tracking-[0.28em] text-[#1A1A1A]/35 font-semibold mb-2">
-                    Punto de venta
-                  </p>
+                  <p className="text-[11px] uppercase tracking-[0.28em] text-[#1A1A1A]/35 font-semibold mb-2"><SiteText id="Locations.text_3" /></p>
                   <h3 className="text-[1.45rem] leading-tight font-serif text-[#4A5D4E]">
                     {loc.title}
                   </h3>
@@ -63,9 +62,7 @@ const Locations = () => {
                         <p className="text-sm leading-relaxed text-[#1A1A1A]/75 group-hover/item:text-[#1A1A1A] transition-colors">
                           {item.label}
                         </p>
-                        <span className="mt-2 inline-block text-[11px] font-semibold uppercase tracking-[0.22em] text-[#4A5D4E]/55 group-hover/item:text-[#4A5D4E]">
-                          Ver ubicación
-                        </span>
+                        <span className="mt-2 inline-block text-[11px] font-semibold uppercase tracking-[0.22em] text-[#4A5D4E]/55 group-hover/item:text-[#4A5D4E]"><SiteText id="Locations.text_4" /></span>
                       </div>
                     </a>
                   ))}
@@ -87,18 +84,13 @@ const Locations = () => {
             className="max-w-4xl mx-auto rounded-[36px] bg-white border border-[#1A1A1A]/[0.06] p-8 md:p-12 lg:p-14 shadow-[0_20px_60px_rgba(0,0,0,0.06)]"
           >
             <div className="text-center max-w-2xl mx-auto mb-10">
-              <p className="text-xs uppercase tracking-[0.3em] font-bold text-[#C5A059] mb-4">
-                Visítanos
-              </p>
+              <p className="text-xs uppercase tracking-[0.3em] font-bold text-[#C5A059] mb-4"><SiteText id="Locations.text_5" /></p>
 
               <h3 className="text-4xl md:text-5xl lg:text-6xl font-serif text-[#1A1A1A] leading-tight">
                 {mainLocation.title}
               </h3>
 
-              <p className="mt-5 text-base md:text-lg text-[#1A1A1A]/60 leading-relaxed">
-                Descubre nuestros productos de manera presencial y encuentra el estilo
-                perfecto para ti.
-              </p>
+              <p className="mt-5 text-base md:text-lg text-[#1A1A1A]/60 leading-relaxed"><SiteText id="Locations.text_6" /></p>
             </div>
 
             <div className="rounded-[28px] bg-[#F8F7F3] border border-[#1A1A1A]/[0.05] p-6 md:p-8">
@@ -111,17 +103,13 @@ const Locations = () => {
                 </div>
 
                 <div>
-                  <p className="text-xs uppercase tracking-[0.22em] font-bold text-[#1A1A1A]/40 mb-2">
-                    Ubicación Principal
-                  </p>
+                  <p className="text-xs uppercase tracking-[0.22em] font-bold text-[#1A1A1A]/40 mb-2"><SiteText id="Locations.text_7" /></p>
 
                   <p className="text-2xl md:text-3xl font-serif text-[#1A1A1A]">
                     {mainLocation.items.map((item) => <a key={item.href} href={item.href} target="_blank" rel="noopener noreferrer" className="block hover:underline">{item.label}</a>)}
                   </p>
 
-                  <p className="mt-2 text-sm md:text-base text-[#1A1A1A]/55">
-                    Visítanos y conoce nuestra colección disponible en tienda.
-                  </p>
+                  <p className="mt-2 text-sm md:text-base text-[#1A1A1A]/55"><SiteText id="Locations.text_8" /></p>
                 </div>
               </div>
             </div>

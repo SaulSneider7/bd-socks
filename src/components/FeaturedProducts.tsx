@@ -1,3 +1,4 @@
+import SiteText from '../content/SiteText';
 import { Link } from 'react-router-dom';
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
 import { faArrowRight } from '@fortawesome/free-solid-svg-icons';
@@ -12,14 +13,11 @@ const FeaturedProducts = () => {
         <div className="flex flex-col md:flex-row md:items-end justify-between mb-20 gap-8">
           <div className="max-w-xl">
             {/* SEO: H2 con keyword principal */}
-            <h2 id="featured-title" className="text-5xl md:text-6xl font-serif text-[#1A1A1A] leading-tight">
-              Calcetines <span className="italic">BD Socks</span>
+            <h2 id="featured-title" className="text-5xl md:text-6xl font-serif text-[#1A1A1A] leading-tight"><SiteText id="FeaturedProducts.text_1" /> <span className="italic"><SiteText id="FeaturedProducts.text_2" /></span>
             </h2>
           </div>
 
-          <Link to="/catalogo" className="group inline-flex items-center text-sm uppercase tracking-widest font-bold text-[#1A1A1A] hover:text-[#4A5D4E] transition-all">
-            Ver Catálogo Completo
-            <FontAwesomeIcon icon={faArrowRight} className="ml-3 w-4 h-4 group-hover:translate-x-2 transition-transform" />
+          <Link to="/catalogo" className="group inline-flex items-center text-sm uppercase tracking-widest font-bold text-[#1A1A1A] hover:text-[#4A5D4E] transition-all"><SiteText id="FeaturedProducts.text_3" /><FontAwesomeIcon icon={faArrowRight} className="ml-3 w-4 h-4 group-hover:translate-x-2 transition-transform" />
           </Link>
         </div>
 
@@ -78,9 +76,7 @@ const FeaturedProducts = () => {
                     {/* Tallas */}
                     {product.sizes && product.sizes.length > 0 && (
                       <div className="pt-2">
-                        <p className="text-[11px] uppercase tracking-[0.22em] font-bold text-[#1A1A1A]/45 mb-2">
-                          Tallas
-                        </p>
+                        <p className="text-[11px] uppercase tracking-[0.22em] font-bold text-[#1A1A1A]/45 mb-2"><SiteText id="FeaturedProducts.text_4" /></p>
 
                         <div className="flex flex-wrap gap-2">
                           {product.sizes.map((size) => (

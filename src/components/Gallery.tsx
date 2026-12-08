@@ -1,3 +1,4 @@
+import SiteText from '../content/SiteText';
 import React from "react";
 import { useContent } from '../content/ContentContext';
 import { motion } from "framer-motion";
@@ -39,8 +40,7 @@ const Gallery: React.FC = () => {
                         whileInView={{ opacity: 1, y: 0 }}
                         viewport={{ once: true }}
                         className="text-4xl md:text-5xl font-serif font-bold text-[#1A1A1A] mb-4"
-                    >
-                        Calcetines para <span className="text-[#B59410] italic">Momentos &Uacute;nicos</span>
+                    ><SiteText id="Gallery.text_1" /> <span className="text-[#B59410] italic"><SiteText id="Gallery.text_2" /></span>
                     </motion.h2>
                     <div className="w-20 h-1 bg-[#B59410] mx-auto mb-6" aria-hidden="true" />
                 </div>
@@ -85,11 +85,9 @@ const Gallery: React.FC = () => {
                                 <div className="w-8 h-8 rounded-lg bg-[#B59410] flex items-center justify-center text-white">
                                     <FontAwesomeIcon icon={faHashtag} size="sm" />
                                 </div>
-                                <span className="text-xl font-serif font-bold text-[#1A1A1A] uppercase tracking-wider">Two moments. One story </span>
+                                <span className="text-xl font-serif font-bold text-[#1A1A1A] uppercase tracking-wider"><SiteText id="Gallery.text_3" /> </span>
                             </div>
-                            <p className="text-[#1A1A1A]/50 text-sm font-light">
-                                Únete a nuestra comunidad y descubre el confort del algodón premium.
-                            </p>
+                            <p className="text-[#1A1A1A]/50 text-sm font-light"><SiteText id="Gallery.text_4" /></p>
                         </div>
 
                         {/* CTA Principal con Atributos de Título */}
@@ -101,9 +99,7 @@ const Gallery: React.FC = () => {
                             >
                                 <div className="absolute inset-0 w-0 bg-[#B59410] transition-all duration-300 ease-out group-hover:w-full" />
 
-                                <span className="relative z-10 flex items-center justify-center gap-3">
-                                    Explorar Colección Completa
-                                    <FontAwesomeIcon
+                                <span className="relative z-10 flex items-center justify-center gap-3"><SiteText id="Gallery.text_5" /><FontAwesomeIcon
                                         icon={faArrowRight}
                                         className="group-hover:translate-x-1 transition-transform"
                                     />
@@ -119,8 +115,8 @@ const Gallery: React.FC = () => {
                             className="group flex items-center gap-4 hover:opacity-80 transition-opacity"
                         >
                             <div className="text-right hidden sm:block">
-                                <p className="text-[#1A1A1A] font-bold text-sm">Síguenos en Instagram</p>
-                                <p className="text-[#B59410] text-xs font-medium">@bdsocks.latam</p>
+                                <p className="text-[#1A1A1A] font-bold text-sm"><SiteText id="Gallery.text_6" /></p>
+                                <p className="text-[#B59410] text-xs font-medium"><SiteText id="Gallery.text_7" /></p>
                             </div>
                             <div className="w-14 h-14 rounded-2xl bg-white shadow-lg flex items-center justify-center text-2xl text-[#1A1A1A] group-hover:text-[#B59410] transition-colors duration-300">
                                 <FontAwesomeIcon icon={faInstagram} aria-label="Instagram de BD SOCKS" />

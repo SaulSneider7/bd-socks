@@ -1,3 +1,5 @@
+> **Actualizacion de la tienda existente en cPanel:** usa [ACTUALIZAR-BDECOSTORE.md](ACTUALIZAR-BDECOSTORE.md), con las rutas reales y CRON sin terminal. No uses el SQL ni los ZIP de instalacion inicial para actualizar.
+
 # Instalar BD SOCKS en bdecostore.com
 
 Entrega preparada el 21 de noviembre de 2026. Reemplaza el frontend existente y añade Laravel con una base de datos nueva. No requiere npm ni Composer en el hosting.

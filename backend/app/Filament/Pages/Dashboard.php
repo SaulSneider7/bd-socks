@@ -23,6 +23,7 @@ class Dashboard extends \Filament\Pages\Dashboard
                 ['label' => 'Puntos de venta activos', 'value' => Location::where('is_active', true)->where('is_primary', false)->count()],
             ],
             'modules' => [
+                ['title' => 'Textos de secciones', 'text' => 'Edita títulos, párrafos, botones y testimonios de la web.', 'icon' => 'heroicon-o-pencil-square', 'url' => \App\Filament\Resources\SectionContentResource::getUrl()],
                 ['title' => 'Banner de campaña', 'text' => 'Publica una imagen para Navidad, Cyber o una ocasión especial.', 'icon' => 'heroicon-o-megaphone', 'url' => CampaignBanner::getUrl()],
                 ['title' => 'Productos', 'text' => 'Organiza tu catálogo, precios, tallas e imágenes.', 'icon' => 'heroicon-o-cube', 'url' => ProductResource::getUrl()],
                 ['title' => 'Productos destacados', 'text' => 'Elige los productos que recibirán a tus visitantes.', 'icon' => 'heroicon-o-star', 'url' => FeaturedProducts::getUrl()],

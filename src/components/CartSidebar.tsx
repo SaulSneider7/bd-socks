@@ -1,3 +1,4 @@
+import SiteText from '../content/SiteText';
 import { motion, AnimatePresence } from 'framer-motion';
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
 import { faXmark, faShoppingBag, faMinus, faPlus, faChevronRight } from '@fortawesome/free-solid-svg-icons';
@@ -54,7 +55,7 @@ const CartSidebar = ({
             className="fixed right-0 top-0 bottom-0 w-full max-w-md bg-white z-[70] shadow-2xl flex flex-col"
           >
             <div className="p-6 border-b border-[#1A1A1A]/5 flex items-center justify-between bg-[#F9F7F2]">
-              <h2 className="text-2xl font-serif text-[#1A1A1A]">Tu Carrito</h2>
+              <h2 className="text-2xl font-serif text-[#1A1A1A]"><SiteText id="CartSidebar.text_1" /></h2>
               <button
                 onClick={onClose}
                 className="p-2 hover:bg-[#1A1A1A]/5 rounded-full transition-colors"
@@ -67,7 +68,7 @@ const CartSidebar = ({
               {cart.length === 0 ? (
                 <div className="h-full flex flex-col items-center justify-center text-[#1A1A1A]/40 space-y-4">
                   <FontAwesomeIcon icon={faShoppingBag} className="w-12 h-12" />
-                  <p className="font-serif italic text-lg">Tu carrito está vacío</p>
+                  <p className="font-serif italic text-lg"><SiteText id="CartSidebar.text_2" /></p>
                 </div>
               ) : (
                 cart.map((item, idx) => (
@@ -86,7 +87,7 @@ const CartSidebar = ({
                           <div>
                             <h3 className="font-serif text-lg text-[#1A1A1A]">{item.name}</h3>
                             {item.selectedSize && (
-                              <span className="text-[10px] uppercase tracking-widest font-bold text-[#1A1A1A]/40">Talla: {item.selectedSize}</span>
+                              <span className="text-[10px] uppercase tracking-widest font-bold text-[#1A1A1A]/40"><SiteText id="CartSidebar.text_3" /> {item.selectedSize}</span>
                             )}
                           </div>
                           <button
@@ -114,15 +115,13 @@ const CartSidebar = ({
             {cart.length > 0 && (
               <div className="p-6 border-t border-[#1A1A1A]/5 bg-[#F1EFE9]">
                 <div className="flex justify-between items-center mb-6">
-                  <span className="text-[#1A1A1A]/40 uppercase tracking-widest text-xs font-bold">Subtotal</span>
+                  <span className="text-[#1A1A1A]/40 uppercase tracking-widest text-xs font-bold"><SiteText id="CartSidebar.text_4" /></span>
                   <span className="text-2xl font-serif text-[#1A1A1A]">S/ {cartTotal.toFixed(2)}</span>
                 </div>
                 <button
                   onClick={onCheckout}
                   className="w-full bg-[#4A5D4E] text-white py-5 rounded-xl font-bold uppercase tracking-widest text-sm hover:bg-[#3D4D40] transition-all flex items-center justify-center shadow-lg shadow-[#4A5D4E]/20"
-                >
-                  Finalizar Pedido vía WhatsApp
-                  <FontAwesomeIcon icon={faChevronRight} className="ml-2 w-4 h-4" />
+                ><SiteText id="CartSidebar.text_5" /><FontAwesomeIcon icon={faChevronRight} className="ml-2 w-4 h-4" />
                 </button>
               </div>
             )}

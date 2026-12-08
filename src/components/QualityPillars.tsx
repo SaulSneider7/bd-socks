@@ -1,3 +1,4 @@
+import SiteText from '../content/SiteText';
 import { motion } from 'framer-motion';
 
 const QualityPillars = () => {
@@ -5,12 +6,9 @@ const QualityPillars = () => {
     <section className="py-32 bg-[#1A1A1A] text-white px-6" aria-labelledby="pillars-title">
       <div className="max-w-7xl mx-auto">
         <div className="text-center mb-24">
-          <span className="text-xs uppercase tracking-[0.4em] text-[#C5A059] font-bold mb-4 block">
-            Calidad Sin Compromisos
-          </span>
+          <span className="text-xs uppercase tracking-[0.4em] text-[#C5A059] font-bold mb-4 block"><SiteText id="QualityPillars.text_1" /></span>
           {/* SEO: H2 con la palabra clave principal integrada */}
-          <h2 id="pillars-title" className="text-5xl font-serif italic">
-            ¿Por qué elegir nuestros <span className="text-[#C5A059]">calcetines</span>?
+          <h2 id="pillars-title" className="text-5xl font-serif italic"><SiteText id="QualityPillars.text_2" /> <span className="text-[#C5A059]"><SiteText id="QualityPillars.text_3" /></span>?
           </h2>
         </div>
 
@@ -23,10 +21,8 @@ const QualityPillars = () => {
             className="space-y-6 text-center"
           >
             <div className="text-6xl font-serif italic text-[#4A5D4E]" aria-hidden="true">01</div>
-            <h3 className="text-2xl font-serif">Tejido de alta densidad</h3>
-            <p className="text-white/50 text-sm leading-relaxed">
-              Nuestro tejido de alta densidad proporciona una textura fina, suave y resistente. Su construcción mejora la durabilidad y el confort, ofreciendo una experiencia superior en cada uso.
-            </p>
+            <h3 className="text-2xl font-serif"><SiteText id="QualityPillars.text_4" /></h3>
+            <p className="text-white/50 text-sm leading-relaxed"><SiteText id="QualityPillars.text_5" /></p>
           </motion.div>
 
           {/* Pilar 02 */}
@@ -39,10 +35,8 @@ const QualityPillars = () => {
           >
             <div className="text-6xl font-serif italic text-[#4A5D4E]" aria-hidden="true">02</div>
             {/* SEO: Frase clave exacta inyectada en el título */}
-            <h3 className="text-2xl font-serif">Algodón Orgánico</h3>
-            <p className="text-white/50 text-sm leading-relaxed">
-              El <strong>algodón orgánico</strong> ofrece suavidad natural, mayor frescura y cero químicos agresivos. Es ideal para pieles sensibles y reduce el impacto ambiental desde su cultivo hasta el producto final. Además, su fibra pura mejora la transpirabilidad, la durabilidad y la comodidad diaria. Un material responsable que cuida tus pies y también al planeta.
-            </p>
+            <h3 className="text-2xl font-serif"><SiteText id="QualityPillars.text_6" /></h3>
+            <p className="text-white/50 text-sm leading-relaxed"><SiteText id="QualityPillars.text_7" /> <strong><SiteText id="QualityPillars.text_8" /></strong> <SiteText id="QualityPillars.text_9" /></p>
           </motion.div>
 
           {/* Pilar 03 */}
@@ -54,10 +48,8 @@ const QualityPillars = () => {
             className="space-y-6 text-center"
           >
             <div className="text-6xl font-serif italic text-[#4A5D4E]" aria-hidden="true">03</div>
-            <h3 className="text-2xl font-serif">Ajuste Anatómico</h3>
-            <p className="text-white/50 text-sm leading-relaxed">
-              Diseñadas para el dia a dia y un acabado sin costuras, que potencian la suavidad del algodón orgánico, brindando una experiencia cómoda, responsable y libre de molestias.
-            </p>
+            <h3 className="text-2xl font-serif"><SiteText id="QualityPillars.text_10" /></h3>
+            <p className="text-white/50 text-sm leading-relaxed"><SiteText id="QualityPillars.text_11" /></p>
           </motion.div>
         </div>
       </div>

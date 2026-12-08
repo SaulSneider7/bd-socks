@@ -47,6 +47,22 @@
                 <input id="banner-alt" name="alt" type="text" maxlength="255" value="{{ old('alt', $banner?->alt ?? 'Promoción BD SOCKS') }}" style="display:block;width:100%;padding:12px;border:1px solid #cbd5c6;border-radius:10px" />
                 @error('alt') <p role="alert">{{ $message }}</p> @enderror
             </div>
+            <div class="space-y-3">
+                <label for="banner-link">Enlace al hacer clic (opcional)</label>
+                <input id="banner-link" name="link_url" type="url" maxlength="2048" placeholder="https://bdecostore.com/catalogo" value="{{ old('link_url', $banner?->link_url) }}" style="display:block;width:100%;padding:12px;border:1px solid #cbd5c6;border-radius:10px" />
+                <p>La imagen abrirá este enlace en la misma pestaña. Usa una dirección completa con https://. Déjalo vacío para que el banner no tenga enlace.</p>
+                @error('link_url') <p role="alert">{{ $message }}</p> @enderror
+            </div>
+            <div class="space-y-3">
+                <label for="banner-mobile">Imagen para móviles (opcional)</label>
+                <input id="banner-mobile" name="mobile_image" type="file" accept="image/jpeg,image/png,image/webp" style="display:block;width:100%;padding:14px;border:1px solid #cbd5c6;border-radius:10px" />
+                <p>Recomendado: 800 × 600 px, máximo 5 MB. Se mostrará completa en pantallas menores a 768 px. Sin esta imagen se amplía el banner principal recortando los laterales: mantén el texto importante en el centro.</p>
+                @error('mobile_image') <p role="alert">{{ $message }} Vuelve a seleccionar el archivo.</p> @enderror
+                @if ($banner?->mobile_path)
+                    <img src="{{ \Illuminate\Support\Facades\Storage::disk('public')->url($banner->mobile_path) }}" alt="Banner móvil guardado" style="max-height:240px;max-width:100%;object-fit:contain;border-radius:12px" />
+                    <label style="display:flex;gap:10px;align-items:center"><input type="checkbox" name="remove_mobile_image" value="1" @checked(old('remove_mobile_image')) /> Quitar imagen móvil y usar la principal</label>
+                @endif
+            </div>
             <input type="hidden" name="is_active" value="0" />
             <label style="display:flex;gap:10px;align-items:center">
                 <input name="is_active" type="checkbox" value="1" @checked(old('is_active', $banner?->is_active ?? true)) />

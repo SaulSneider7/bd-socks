@@ -4,6 +4,7 @@ namespace App\Policies;
 
 use App\Models\Location;
 use App\Models\MediaImage;
+use App\Models\SectionContent;
 use App\Models\User;
 use Illuminate\Database\Eloquent\Model;
 
@@ -16,6 +17,7 @@ class ContentPolicy
     public function delete(User $user, Model $record): bool
     {
         return $user->is_admin
+            && ! ($record instanceof SectionContent)
             && ! ($record instanceof Location && $record->is_primary)
             && ! ($record instanceof MediaImage && $record->section !== 'hero');
     }

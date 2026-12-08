@@ -1,4 +1,5 @@
 import { useContent } from './content/ContentContext';
+import { changeCartQuantity, removeCartItem } from './cart';
 import { useState, useEffect, useMemo } from 'react';
 import { BrowserRouter as Router, Routes, Route, useLocation } from 'react-router-dom';
 // Components
@@ -15,6 +16,7 @@ import Locations from './components/Locations';
 import Contact from './components/Contact';
 import Gallery from './components/Gallery';
 import CatalogPage from './components/CatalogPage';
+import HelpPage from './components/HelpPage';
 import CartSidebar from './components/CartSidebar';
 import WhatsAppFloatingButton from './components/WhatsAppFloatingButton';
 
@@ -104,18 +106,12 @@ export default function App() {
         setIsCartOpen(true);
     };
 
-    const removeFromCart = (id: number) => {
-        setCart(prev => prev.filter(item => item.id !== id));
+    const removeFromCart = (id: number, selectedSize?: string) => {
+        setCart(prev => removeCartItem(prev, id, selectedSize));
     };
 
-    const updateQuantity = (id: number, delta: number) => {
-        setCart(prev => prev.map(item => {
-            if (item.id === id) {
-                const newQty = Math.max(1, item.quantity + delta);
-                return { ...item, quantity: newQty };
-            }
-            return item;
-        }));
+    const updateQuantity = (id: number, delta: number, selectedSize?: string) => {
+        setCart(prev => changeCartQuantity(prev, id, delta, selectedSize));
     };
 
     const cartTotal = useMemo(() =>
@@ -155,6 +151,7 @@ export default function App() {
                 <main className="flex-1" role="main">
                     <Routes>
                         <Route path="/" element={<HomePage />} />
+                        <Route path="/ayuda" element={<HelpPage />} />
                         <Route
                             path="/catalogo"
                             element={<CatalogPage addToCart={addToCart} />}

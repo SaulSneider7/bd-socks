@@ -1,3 +1,4 @@
+import SiteText from '../content/SiteText';
 import React, { useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { motion, AnimatePresence } from 'framer-motion';
@@ -113,8 +114,7 @@ const ProductCard: React.FC<{
 
           {productImages.length > 1 && (
             <div className="absolute bottom-4 right-4 z-10 rounded-full bg-black/55 px-3 py-1.5 text-[10px] font-bold uppercase tracking-[0.16em] text-white backdrop-blur-md">
-              {productImages.length} vistas
-            </div>
+              {productImages.length} <SiteText id="CatalogPage.text_1" /></div>
           )}
 
           <div className="absolute inset-x-4 bottom-4 z-10">
@@ -124,9 +124,7 @@ const ProductCard: React.FC<{
               onClick={() => addToCart(product, selectedSize)}
               className="w-full md:hidden rounded-2xl bg-[#4A5D4E] text-white py-3.5 text-xs uppercase tracking-[0.22em] font-bold shadow-[0_14px_30px_rgba(74,93,78,0.28)] active:scale-[0.98] transition-all"
             >
-              <FontAwesomeIcon icon={faCartPlus} className="mr-2" />
-              Añadir
-            </button>
+              <FontAwesomeIcon icon={faCartPlus} className="mr-2" /><SiteText id="CatalogPage.text_2" /></button>
 
             {/* Desktop */}
             <div className="hidden md:block translate-y-8 opacity-0 group-hover:translate-y-0 group-hover:opacity-100 transition-all duration-300">
@@ -135,9 +133,7 @@ const ProductCard: React.FC<{
                 onClick={() => addToCart(product, selectedSize)}
                 className="w-full rounded-2xl bg-[#4A5D4E] text-white py-4 text-xs uppercase tracking-[0.24em] font-bold shadow-[0_18px_35px_rgba(74,93,78,0.30)] hover:bg-[#3D4D40] transition-all"
               >
-                <FontAwesomeIcon icon={faCartPlus} className="mr-2" />
-                Añadir al carrito
-              </button>
+                <FontAwesomeIcon icon={faCartPlus} className="mr-2" /><SiteText id="CatalogPage.text_3" /></button>
             </div>
           </div>
         </div>
@@ -166,9 +162,7 @@ const ProductCard: React.FC<{
               itemScope
               itemType="https://schema.org/Offer"
             >
-              <p className="text-[11px] uppercase tracking-[0.18em] text-[#1A1A1A]/35 font-bold mb-1">
-                Precio
-              </p>
+              <p className="text-[11px] uppercase tracking-[0.18em] text-[#1A1A1A]/35 font-bold mb-1"><SiteText id="CatalogPage.text_4" /></p>
 
               <meta itemProp="priceCurrency" content="PEN" />
               <meta itemProp="price" content={product.price.toString()} />
@@ -184,9 +178,7 @@ const ProductCard: React.FC<{
           {product.sizes && product.sizes.length > 0 && (
             <div className="mt-4">
               <div className="flex items-center gap-3 mb-3">
-                <span className="text-[11px] uppercase tracking-[0.22em] font-bold text-[#1A1A1A]/45">
-                  Tallas Disponibles
-                </span>
+                <span className="text-[11px] uppercase tracking-[0.22em] font-bold text-[#1A1A1A]/45"><SiteText id="CatalogPage.text_5" /></span>
 
                 <div className="h-px flex-1 bg-[#1A1A1A]/[0.08]" />
               </div>
@@ -263,17 +255,13 @@ const CatalogPage = ({ addToCart }: CatalogPageProps) => {
           {/* Bloque Izquierdo: Título y Descripción Principal */}
           <div className="flex-1 max-w-4xl">
             <Link to="/" className="inline-flex items-center text-xs uppercase tracking-widest text-[#1A1A1A]/40 font-bold mb-6 hover:text-[#1A1A1A] transition-colors">
-              <FontAwesomeIcon icon={faArrowLeft} className="w-3 h-3 mr-2" /> Volver al Inicio
-            </Link>
+              <FontAwesomeIcon icon={faArrowLeft} className="w-3 h-3 mr-2" /> <SiteText id="CatalogPage.text_6" /></Link>
 
-            <h1 id="catalog-main-title" className="text-5xl md:text-6xl lg:text-7xl font-serif text-[#1A1A1A] tracking-tight leading-[1.1]">
-              Catálogo <br className="hidden md:block" />
-              <span className="text-[#4A5D4E]">Calcetines de algod&oacute;n Org&aacute;nico</span>
+            <h1 id="catalog-main-title" className="text-5xl md:text-6xl lg:text-7xl font-serif text-[#1A1A1A] tracking-tight leading-[1.1]"><SiteText id="CatalogPage.text_7" /> <br className="hidden md:block" />
+              <span className="text-[#4A5D4E]"><SiteText id="CatalogPage.text_8" /></span>
             </h1>
 
-            <p className="mt-8 text-[#1A1A1A]/70 text-lg md:text-xl font-light leading-relaxed">
-              Explora nuestra colección de calcetines, diseñados sin costuras y con propiedades hipoalergénicas para brindarte máxima comodidad, cuidando tu piel y el planeta.
-            </p>
+            <p className="mt-8 text-[#1A1A1A]/70 text-lg md:text-xl font-light leading-relaxed"><SiteText id="CatalogPage.text_9" /></p>
           </div>
         </div>
 

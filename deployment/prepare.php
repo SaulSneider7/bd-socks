@@ -48,8 +48,8 @@ $password = bin2hex(random_bytes(16));
 $email = 'admin@bdsocks.local';
 $hash = password_hash($password, PASSWORD_BCRYPT, ['cost' => 12]);
 $pdo = DB::connection()->getPdo();
-$tables = ['migrations', 'users', 'password_reset_tokens', 'sessions', 'cache', 'cache_locks', 'jobs', 'job_batches', 'failed_jobs', 'products', 'media_images', 'locations'];
-$dataTables = ['migrations', 'products', 'media_images', 'locations'];
+$tables = ['migrations', 'users', 'password_reset_tokens', 'sessions', 'cache', 'cache_locks', 'jobs', 'job_batches', 'failed_jobs', 'products', 'media_images', 'locations', 'section_contents'];
+$dataTables = ['migrations', 'products', 'media_images', 'locations', 'section_contents'];
 $sql = "-- BD SOCKS: instalación inicial en una base de datos VACÍA.\n-- No contiene sesiones, contraseñas locales ni datos de prueba.\n-- No volver a importar sobre producción: no es una actualización.\nSET NAMES utf8mb4;\nSET SQL_MODE = 'NO_AUTO_VALUE_ON_ZERO';\nSET time_zone = '+00:00';\n\n";
 $counts = [];
 DB::transaction(function () use (&$sql, &$counts, $tables, $dataTables, $pdo, $email, $hash) {

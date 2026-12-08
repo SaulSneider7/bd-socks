@@ -1,0 +1,701 @@
+{
+  "Hero": {
+    "label": "Portada principal",
+    "fields": {
+      "text_1": {
+        "label": "Texto: Premium Quality",
+        "value": "Premium Quality"
+      },
+      "text_2": {
+        "label": "Título: Sofisticación",
+        "value": "Sofisticación"
+      },
+      "text_3": {
+        "label": "Título: en cada paso.",
+        "value": "en cada paso."
+      },
+      "text_4": {
+        "label": "Texto: Calcetines elaborados con algodón orgánico y tejido de alta de…",
+        "value": "Calcetines elaborados con algodón orgánico y tejido de alta densidad, bajo estándares internacionales y diseños europeos para ofrecerte una calidad superior."
+      },
+      "text_5": {
+        "label": "Botón / enlace: Ver Catálogo",
+        "value": "Ver Catálogo"
+      },
+      "text_6": {
+        "label": "Botón / enlace: Nuestra Historia",
+        "value": "Nuestra Historia"
+      },
+      "text_7": {
+        "label": "Texto: Algodón Orgánico",
+        "value": "Algodón Orgánico"
+      },
+      "text_8": {
+        "label": "Texto: \"Calcetines que combinan comodidad con sostenibilidad\"",
+        "value": "\"Calcetines que combinan comodidad con sostenibilidad\""
+      }
+    }
+  },
+  "Philosophy": {
+    "label": "Nuestra historia",
+    "fields": {
+      "text_1": {
+        "label": "Texto: Detalle del tejido de nuestras medias de 200 hilos.",
+        "value": "Detalle del tejido de nuestras medias de 200 hilos."
+      },
+      "text_2": {
+        "label": "Texto: Presentación de empaque premium BD SOCKS.",
+        "value": "Presentación de empaque premium BD SOCKS."
+      },
+      "text_3": {
+        "label": "Texto: Marca Peruana",
+        "value": "Marca Peruana"
+      },
+      "text_4": {
+        "label": "Título: Alma Peruana,",
+        "value": "Alma Peruana,"
+      },
+      "text_5": {
+        "label": "Título: Diseño Europeo.",
+        "value": "Diseño Europeo."
+      },
+      "text_6": {
+        "label": "Texto: BD SOCKS es una marca peruana de calcetines, elaborados con al…",
+        "value": "BD SOCKS es una marca peruana de calcetines, elaborados con algodón orgánico, sostenible y respetuoso con el medio ambiente, diseñados bajo los más altos estándares internacionales. Inspirados en la sofisticación del diseño europeo, ofrecemos productos reconocidos por su durabilidad y calidad superior, gracias a un tejido de alta densidad que garantiza un acabado impecable."
+      },
+      "text_7": {
+        "label": "Texto: Nuestros calcetines brindan comodidad, con un ajuste perfecto,…",
+        "value": "Nuestros calcetines brindan comodidad, con un ajuste perfecto, diseño sin costuras que evita molestias y una alta transpirabilidad. Cuenta con propiedades hipoalergénicas que cuidan la piel y previenen irritaciones. Ofreciendo una experiencia fresca, protegida y confortable desde el primer paso."
+      }
+    }
+  },
+  "QualityPillars": {
+    "label": "Calidad",
+    "fields": {
+      "text_1": {
+        "label": "Texto: Calidad Sin Compromisos",
+        "value": "Calidad Sin Compromisos"
+      },
+      "text_2": {
+        "label": "Título: ¿Por qué elegir nuestros",
+        "value": "¿Por qué elegir nuestros"
+      },
+      "text_3": {
+        "label": "Título: calcetines",
+        "value": "calcetines"
+      },
+      "text_4": {
+        "label": "Título: Tejido de alta densidad",
+        "value": "Tejido de alta densidad"
+      },
+      "text_5": {
+        "label": "Texto: Nuestro tejido de alta densidad proporciona una textura fina, …",
+        "value": "Nuestro tejido de alta densidad proporciona una textura fina, suave y resistente. Su construcción mejora la durabilidad y el confort, ofreciendo una experiencia superior en cada uso."
+      },
+      "text_6": {
+        "label": "Título: Algodón Orgánico",
+        "value": "Algodón Orgánico"
+      },
+      "text_7": {
+        "label": "Texto: El",
+        "value": "El"
+      },
+      "text_8": {
+        "label": "Texto: algodón orgánico",
+        "value": "algodón orgánico"
+      },
+      "text_9": {
+        "label": "Texto: ofrece suavidad natural, mayor frescura y cero químicos agresi…",
+        "value": "ofrece suavidad natural, mayor frescura y cero químicos agresivos. Es ideal para pieles sensibles y reduce el impacto ambiental desde su cultivo hasta el producto final. Además, su fibra pura mejora la transpirabilidad, la durabilidad y la comodidad diaria. Un material responsable que cuida tus pies y también al planeta."
+      },
+      "text_10": {
+        "label": "Título: Ajuste Anatómico",
+        "value": "Ajuste Anatómico"
+      },
+      "text_11": {
+        "label": "Texto: Diseñadas para el dia a dia y un acabado sin costuras, que pot…",
+        "value": "Diseñadas para el dia a dia y un acabado sin costuras, que potencian la suavidad del algodón orgánico, brindando una experiencia cómoda, responsable y libre de molestias."
+      }
+    }
+  },
+  "FeaturedProducts": {
+    "label": "Productos destacados",
+    "fields": {
+      "text_1": {
+        "label": "Título: Calcetines",
+        "value": "Calcetines"
+      },
+      "text_2": {
+        "label": "Título: BD Socks",
+        "value": "BD Socks"
+      },
+      "text_3": {
+        "label": "Botón / enlace: Ver Catálogo Completo",
+        "value": "Ver Catálogo Completo"
+      },
+      "text_4": {
+        "label": "Botón / enlace: Tallas",
+        "value": "Tallas"
+      }
+    }
+  },
+  "Gallery": {
+    "label": "Galería",
+    "fields": {
+      "text_1": {
+        "label": "Título: Calcetines para",
+        "value": "Calcetines para"
+      },
+      "text_2": {
+        "label": "Título: Momentos Únicos",
+        "value": "Momentos Únicos"
+      },
+      "text_3": {
+        "label": "Texto: Two moments. One story",
+        "value": "Two moments. One story"
+      },
+      "text_4": {
+        "label": "Texto: Únete a nuestra comunidad y descubre el confort del algodón pr…",
+        "value": "Únete a nuestra comunidad y descubre el confort del algodón premium."
+      },
+      "text_5": {
+        "label": "Botón / enlace: Explorar Colección Completa",
+        "value": "Explorar Colección Completa"
+      },
+      "text_6": {
+        "label": "Botón / enlace: Síguenos en Instagram",
+        "value": "Síguenos en Instagram"
+      },
+      "text_7": {
+        "label": "Botón / enlace: @bdsocks.latam",
+        "value": "@bdsocks.latam"
+      }
+    }
+  },
+  "Testimonials": {
+    "label": "Testimonios",
+    "fields": {
+      "text_1": {
+        "label": "Título: La Experiencia",
+        "value": "La Experiencia"
+      },
+      "text_2": {
+        "label": "Título: BD SOCKS",
+        "value": "BD SOCKS"
+      },
+      "text_3": {
+        "label": "Texto: Lo que dicen de nuestros calcetines",
+        "value": "Lo que dicen de nuestros calcetines"
+      },
+      "text_4": {
+        "label": "Texto: Medias Premium BD SOCKS",
+        "value": "Medias Premium BD SOCKS"
+      },
+      "text_5": {
+        "label": "Texto: , PE",
+        "value": ", PE"
+      },
+      "text_6": {
+        "label": "Nombre: Carlos R.",
+        "value": "Carlos R."
+      },
+      "text_7": {
+        "label": "Opinión: Me encantaron . La suavidad es increible y despues de varias",
+        "value": "Me encantaron . La suavidad es increible y despues de varias lavadas siguen como nuevos."
+      },
+      "text_8": {
+        "label": "Perfil: Cliente Verificado",
+        "value": "Cliente Verificado"
+      },
+      "text_9": {
+        "label": "Ciudad: Lima",
+        "value": "Lima"
+      },
+      "text_10": {
+        "label": "Nombre: Andrea M.",
+        "value": "Andrea M."
+      },
+      "text_11": {
+        "label": "Opinión: Compre estos calcetines para mi amiga y quedo feliz.",
+        "value": "Compre estos calcetines para mi amiga y quedo feliz."
+      },
+      "text_12": {
+        "label": "Perfil: Cliente Verificado",
+        "value": "Cliente Verificado"
+      },
+      "text_13": {
+        "label": "Ciudad: Miraflores",
+        "value": "Miraflores"
+      },
+      "text_14": {
+        "label": "Nombre: Ricardo G.",
+        "value": "Ricardo G."
+      },
+      "text_15": {
+        "label": "Opinión: Buscaba calcetines de buena calidad para el día a día y esta",
+        "value": "Buscaba calcetines de buena calidad para el día a día y estas superaron mis expectativas. No se bajan y el ajuste es perfecto."
+      },
+      "text_16": {
+        "label": "Perfil: Ejecutivo",
+        "value": "Ejecutivo"
+      },
+      "text_17": {
+        "label": "Ciudad: San Isidro",
+        "value": "San Isidro"
+      },
+      "text_18": {
+        "label": "Nombre: Lucía F.",
+        "value": "Lucía F."
+      },
+      "text_19": {
+        "label": "Opinión: Super comodos. Comprare más muy pronto.",
+        "value": "Super comodos. Comprare más muy pronto."
+      },
+      "text_20": {
+        "label": "Perfil: Cliente Verificado",
+        "value": "Cliente Verificado"
+      },
+      "text_21": {
+        "label": "Ciudad: Surco",
+        "value": "Surco"
+      },
+      "text_22": {
+        "label": "Nombre: Mateo S.",
+        "value": "Mateo S."
+      },
+      "text_23": {
+        "label": "Opinión: Ideales para regalo. El empaque y la calidad de los calcetin",
+        "value": "Ideales para regalo. El empaque y la calidad de los calcetines demuestran que cuidan cada detalle."
+      },
+      "text_24": {
+        "label": "Perfil: Cliente Verificado",
+        "value": "Cliente Verificado"
+      },
+      "text_25": {
+        "label": "Ciudad: La Molina",
+        "value": "La Molina"
+      }
+    }
+  },
+  "InstagramFeed": {
+    "label": "Instagram",
+    "fields": {
+      "text_1": {
+        "label": "Texto: Comunidad BD SOCKS",
+        "value": "Comunidad BD SOCKS"
+      },
+      "text_2": {
+        "label": "Título: Estilo y",
+        "value": "Estilo y"
+      },
+      "text_3": {
+        "label": "Título: Tendencia",
+        "value": "Tendencia"
+      },
+      "text_4": {
+        "label": "Título: en Calcetines",
+        "value": "en Calcetines"
+      },
+      "text_5": {
+        "label": "Texto: En BD Socks creemos que los pequeños detalles hacen la diferen…",
+        "value": "En BD Socks creemos que los pequeños detalles hacen la diferencia. Únete a nuestra comunidad y siéntelo tú mismo."
+      },
+      "text_6": {
+        "label": "Botón / enlace: Ver en Instagram",
+        "value": "Ver en Instagram"
+      },
+      "text_7": {
+        "label": "Botón / enlace: Ver publicación en Instagram",
+        "value": "Ver publicación en Instagram"
+      }
+    }
+  },
+  "Locations": {
+    "label": "Tiendas",
+    "fields": {
+      "text_1": {
+        "label": "Texto: Encuéntranos",
+        "value": "Encuéntranos"
+      },
+      "text_2": {
+        "label": "Título: Puntos de Venta",
+        "value": "Puntos de Venta"
+      },
+      "text_3": {
+        "label": "Texto: Punto de venta",
+        "value": "Punto de venta"
+      },
+      "text_4": {
+        "label": "Botón / enlace: Ver ubicación",
+        "value": "Ver ubicación"
+      },
+      "text_5": {
+        "label": "Texto: Visítanos",
+        "value": "Visítanos"
+      },
+      "text_6": {
+        "label": "Texto: Descubre nuestros productos de manera presencial y encuentra e…",
+        "value": "Descubre nuestros productos de manera presencial y encuentra el estilo perfecto para ti."
+      },
+      "text_7": {
+        "label": "Texto: Ubicación Principal",
+        "value": "Ubicación Principal"
+      },
+      "text_8": {
+        "label": "Texto: Visítanos y conoce nuestra colección disponible en tienda.",
+        "value": "Visítanos y conoce nuestra colección disponible en tienda."
+      }
+    }
+  },
+  "Contact": {
+    "label": "Contacto",
+    "fields": {
+      "text_1": {
+        "label": "Título: Contáctanos",
+        "value": "Contáctanos"
+      },
+      "text_2": {
+        "label": "Texto: ¿Tienes alguna duda o consulta corporativa? Nuestro equipo est…",
+        "value": "¿Tienes alguna duda o consulta corporativa? Nuestro equipo está listo para brindarte una atención personalizada."
+      },
+      "text_3": {
+        "label": "Botón / enlace: Email",
+        "value": "Email"
+      },
+      "text_4": {
+        "label": "Botón / enlace: administracion@bd-eco.com",
+        "value": "administracion@bd-eco.com"
+      },
+      "text_5": {
+        "label": "Botón / enlace: Teléfono",
+        "value": "Teléfono"
+      },
+      "text_6": {
+        "label": "Botón / enlace: WhatsApp",
+        "value": "WhatsApp"
+      },
+      "text_7": {
+        "label": "Botón / enlace: Instagram",
+        "value": "Instagram"
+      },
+      "text_8": {
+        "label": "Título: Vive la experiencia BD SOCKS",
+        "value": "Vive la experiencia BD SOCKS"
+      },
+      "text_9": {
+        "label": "Texto: Descubre por qué somos la elección preferida de quienes buscan…",
+        "value": "Descubre por qué somos la elección preferida de quienes buscan calidad, comodidad y estilo, siempre con un enfoque en la sostenibilidad."
+      },
+      "text_10": {
+        "label": "Botón / enlace: Ver Catálogo Completo",
+        "value": "Ver Catálogo Completo"
+      }
+    }
+  },
+  "Footer": {
+    "label": "Pie de página",
+    "fields": {
+      "text_1": {
+        "label": "Texto: BD SOCKS",
+        "value": "BD SOCKS"
+      },
+      "text_2": {
+        "label": "Texto: Elevando el estándar de los calcetines a través del diseño eur…",
+        "value": "Elevando el estándar de los calcetines a través del diseño europeo y el algodón orgánico."
+      },
+      "text_3": {
+        "label": "Título: Navegación",
+        "value": "Navegación"
+      },
+      "text_4": {
+        "label": "Botón / enlace: Inicio",
+        "value": "Inicio"
+      },
+      "text_5": {
+        "label": "Botón / enlace: Catálogo",
+        "value": "Catálogo"
+      },
+      "text_6": {
+        "label": "Botón / enlace: Nosotros",
+        "value": "Nosotros"
+      },
+      "text_7": {
+        "label": "Botón / enlace: Tiendas",
+        "value": "Tiendas"
+      },
+      "text_8": {
+        "label": "Título: Sede Central",
+        "value": "Sede Central"
+      },
+      "text_9": {
+        "label": "Texto: Lima, Perú",
+        "value": "Lima, Perú"
+      },
+      "text_10": {
+        "label": "Texto: administracion@bd-eco.com",
+        "value": "administracion@bd-eco.com"
+      },
+      "text_11": {
+        "label": "Texto: BD SOCKS TODOS LOS DERECHOS RESERVADOS.",
+        "value": "BD SOCKS TODOS LOS DERECHOS RESERVADOS."
+      },
+      "text_12": {
+        "label": "Texto: BD DRY CLEAN EIRL | RUC: 20612173584",
+        "value": "BD DRY CLEAN EIRL | RUC: 20612173584"
+      },
+      "text_13": {
+        "label": "Texto: ELEGANTE • CALIDAD • DISEÑO",
+        "value": "ELEGANTE • CALIDAD • DISEÑO"
+      },
+      "help_link": {
+        "label": "Enlace a la p?gina de ayuda",
+        "value": "Ayuda y consultas"
+      },
+      "whatsapp_link": {
+        "label": "Enlace de atenci?n por WhatsApp",
+        "value": "Consultas por WhatsApp"
+      }
+    }
+  },
+  "CatalogPage": {
+    "label": "Catálogo",
+    "fields": {
+      "text_1": {
+        "label": "Texto: vistas",
+        "value": "vistas"
+      },
+      "text_2": {
+        "label": "Botón / enlace: Añadir",
+        "value": "Añadir"
+      },
+      "text_3": {
+        "label": "Botón / enlace: Añadir al carrito",
+        "value": "Añadir al carrito"
+      },
+      "text_4": {
+        "label": "Texto: Precio",
+        "value": "Precio"
+      },
+      "text_5": {
+        "label": "Texto: Tallas Disponibles",
+        "value": "Tallas Disponibles"
+      },
+      "text_6": {
+        "label": "Botón / enlace: Volver al Inicio",
+        "value": "Volver al Inicio"
+      },
+      "text_7": {
+        "label": "Título: Catálogo",
+        "value": "Catálogo"
+      },
+      "text_8": {
+        "label": "Título: Calcetines de algodón Orgánico",
+        "value": "Calcetines de algodón Orgánico"
+      },
+      "text_9": {
+        "label": "Texto: Explora nuestra colección de calcetines, diseñados sin costura…",
+        "value": "Explora nuestra colección de calcetines, diseñados sin costuras y con propiedades hipoalergénicas para brindarte máxima comodidad, cuidando tu piel y el planeta."
+      }
+    }
+  },
+  "CartSidebar": {
+    "label": "Carrito",
+    "fields": {
+      "text_1": {
+        "label": "Título: Tu Carrito",
+        "value": "Tu Carrito"
+      },
+      "text_2": {
+        "label": "Texto: Tu carrito está vacío",
+        "value": "Tu carrito está vacío"
+      },
+      "text_3": {
+        "label": "Texto: Talla:",
+        "value": "Talla:"
+      },
+      "text_4": {
+        "label": "Texto: Subtotal",
+        "value": "Subtotal"
+      },
+      "text_5": {
+        "label": "Botón / enlace: Finalizar Pedido vía WhatsApp",
+        "value": "Finalizar Pedido vía WhatsApp"
+      }
+    }
+  },
+  "WhatsAppFloatingButton": {
+    "label": "Botón de WhatsApp",
+    "fields": {
+      "text_1": {
+        "label": "Botón / enlace: ¿En qué podemos ayudarte?",
+        "value": "¿En qué podemos ayudarte?"
+      }
+    }
+  },
+  "Navbar": {
+    "label": "Navegación",
+    "fields": {
+      "text_1": {
+        "label": "Enlace: Inicio",
+        "value": "Inicio"
+      },
+      "text_2": {
+        "label": "Enlace: Catálogo",
+        "value": "Catálogo"
+      },
+      "text_3": {
+        "label": "Enlace: Nosotros",
+        "value": "Nosotros"
+      },
+      "text_4": {
+        "label": "Enlace: Galería",
+        "value": "Galería"
+      },
+      "text_5": {
+        "label": "Enlace: Tiendas",
+        "value": "Tiendas"
+      }
+    }
+  },
+  "HelpPage": {
+    "label": "Ayuda y consultas",
+    "fields": {
+      "eyebrow": {
+        "label": "Encabezado peque?o",
+        "value": "Estamos para ayudarte"
+      },
+      "title": {
+        "label": "T?tulo principal",
+        "value": "Ayuda y consultas"
+      },
+      "intro": {
+        "label": "Introducci?n",
+        "value": "Encuentra orientaci?n sobre nuestros calcetines, c?mo hacer tu pedido y c?mo contactarnos. Si necesitas ayuda con un caso particular, conversemos por WhatsApp."
+      },
+      "back": {
+        "label": "Enlace al inicio",
+        "value": "Volver al inicio"
+      },
+      "topics": {
+        "label": "T?tulo del ?ndice",
+        "value": "?Sobre qu? necesitas ayuda?"
+      },
+      "products": {
+        "label": "Categor?a: productos",
+        "value": "Tallas, materiales y cuidados"
+      },
+      "orders": {
+        "label": "Categor?a: pedidos",
+        "value": "Pedidos y env?os"
+      },
+      "changes": {
+        "label": "Categor?a: cambios",
+        "value": "Cambios y consultas sobre tu compra"
+      },
+      "website": {
+        "label": "Categor?a: sitio web",
+        "value": "Problemas con la web y comentarios"
+      },
+      "size_question": {
+        "label": "Pregunta: ?C?mo elijo mi talla?",
+        "value": "?C?mo elijo mi talla?"
+      },
+      "size_answer": {
+        "label": "Respuesta: ?C?mo elijo mi talla?",
+        "value": "Revisa las tallas disponibles en la ficha del producto antes de a?adirlo al carrito. Si tienes dudas sobre cu?l elegir, escr?benos por WhatsApp indicando el modelo y la talla de calzado que usas habitualmente. Te ayudaremos a revisar las opciones."
+      },
+      "material_question": {
+        "label": "Pregunta: ?D?nde consulto los materiales de cada modelo?",
+        "value": "?D?nde consulto los materiales de cada modelo?"
+      },
+      "material_answer": {
+        "label": "Respuesta: ?D?nde consulto los materiales de cada modelo?",
+        "value": "Consulta la informaci?n del producto en el cat?logo. Si necesitas conocer la composici?n exacta o alg?n detalle del tejido, env?anos el nombre del modelo por WhatsApp para que podamos confirmarlo antes de tu compra."
+      },
+      "care_question": {
+        "label": "Pregunta: ?C?mo cuido mis calcetines?",
+        "value": "?C?mo cuido mis calcetines?"
+      },
+      "care_answer": {
+        "label": "Respuesta: ?C?mo cuido mis calcetines?",
+        "value": "Sigue las indicaciones de lavado de la etiqueta o del empaque de tu producto. Separa las prendas por colores y evita productos o temperaturas que la etiqueta no recomiende. Si no encuentras las instrucciones, escr?benos con el nombre o una foto del modelo."
+      },
+      "buy_question": {
+        "label": "Pregunta: ?C?mo realizo un pedido?",
+        "value": "?C?mo realizo un pedido?"
+      },
+      "buy_answer": {
+        "label": "Respuesta: ?C?mo realizo un pedido?",
+        "value": "Elige tus productos en el cat?logo, selecciona la talla disponible y a??delos al carrito. Revisa las cantidades y pulsa Finalizar pedido v?a WhatsApp. Se abrir? una conversaci?n con el resumen para coordinar tu compra; a?adir productos al carrito no confirma el pedido ni realiza un cobro."
+      },
+      "shipping_question": {
+        "label": "Pregunta: ?Cu?nto cuesta el env?o y cu?ndo llegar? mi pedido?",
+        "value": "?Cu?nto cuesta el env?o y cu?ndo llegar? mi pedido?"
+      },
+      "shipping_answer": {
+        "label": "Respuesta: ?Cu?nto cuesta el env?o y cu?ndo llegar? mi pedido?",
+        "value": "Escr?benos indicando tu distrito o ciudad y los productos que deseas. Antes de confirmar la compra, consulta la cobertura, el costo y el plazo estimado para tu direcci?n. Estos datos se coordinan seg?n el destino y la disponibilidad del pedido."
+      },
+      "tracking_question": {
+        "label": "Pregunta: ?C?mo consulto el estado de mi pedido?",
+        "value": "?C?mo consulto el estado de mi pedido?"
+      },
+      "tracking_answer": {
+        "label": "Respuesta: ?C?mo consulto el estado de mi pedido?",
+        "value": "Contin?a la conversaci?n de WhatsApp en la que coordinaste tu compra. Indica tu nombre y la referencia del pedido, si la tienes, para que podamos identificarlo y ayudarte con su estado."
+      },
+      "exchange_question": {
+        "label": "Pregunta: ?C?mo consulto sobre un cambio o una devoluci?n?",
+        "value": "?C?mo consulto sobre un cambio o una devoluci?n?"
+      },
+      "exchange_answer": {
+        "label": "Respuesta: ?C?mo consulto sobre un cambio o una devoluci?n?",
+        "value": "Comun?cate por WhatsApp con la referencia de tu compra y el motivo de la consulta. Te indicaremos las condiciones aplicables y los pasos a seguir para tu caso. Antes de enviar un producto, coordina con el equipo la direcci?n y las instrucciones correspondientes."
+      },
+      "issue_question": {
+        "label": "Pregunta: ?Qu? hago si recib? un producto con alg?n inconveniente?",
+        "value": "?Qu? hago si recib? un producto con alg?n inconveniente?"
+      },
+      "issue_answer": {
+        "label": "Respuesta: ?Qu? hago si recib? un producto con alg?n inconveniente?",
+        "value": "Escr?benos por WhatsApp explicando lo ocurrido. Si es posible, adjunta fotos del producto y del empaque, junto con la referencia de tu compra. Con esa informaci?n podremos revisar el caso y orientarte sobre c?mo continuar."
+      },
+      "technical_question": {
+        "label": "Pregunta: ?Qu? hago si el cat?logo o el carrito no funcionan?",
+        "value": "?Qu? hago si el cat?logo o el carrito no funcionan?"
+      },
+      "technical_answer": {
+        "label": "Respuesta: ?Qu? hago si el cat?logo o el carrito no funcionan?",
+        "value": "Prueba recargar la p?gina y revisar tu conexi?n. Si el problema contin?a, escr?benos indicando qu? intentabas hacer, qu? dispositivo y navegador utilizas y, si es posible, una captura del error. No compartas contrase?as ni datos de pago."
+      },
+      "feedback_question": {
+        "label": "Pregunta: ?D?nde puedo dejar un comentario o sugerencia?",
+        "value": "?D?nde puedo dejar un comentario o sugerencia?"
+      },
+      "feedback_answer": {
+        "label": "Respuesta: ?D?nde puedo dejar un comentario o sugerencia?",
+        "value": "Nos interesa conocer tu experiencia. Puedes enviarnos tus comentarios por WhatsApp, tanto sobre los productos como sobre la p?gina. Cu?ntanos qu? te gust? o qu? podr?amos mejorar para que podamos revisarlo."
+      },
+      "contact_title": {
+        "label": "T?tulo del bloque de contacto",
+        "value": "?Tienes otra consulta o comentario?"
+      },
+      "contact_body": {
+        "label": "Texto del bloque de contacto",
+        "value": "Conversemos. Cu?ntanos qu? necesitas y nuestro equipo te ayudar? a encontrar la informaci?n para tu caso."
+      },
+      "contact_button": {
+        "label": "Bot?n de WhatsApp",
+        "value": "Escr?benos por WhatsApp"
+      },
+      "contact_message": {
+        "label": "Mensaje inicial de WhatsApp",
+        "value": "?Hola BD SOCKS! Vengo de la p?gina de ayuda y tengo una consulta."
+      },
+      "catalog_button": {
+        "label": "Bot?n al cat?logo",
+        "value": "Explorar el cat?logo"
+      }
+    }
+  }
+}

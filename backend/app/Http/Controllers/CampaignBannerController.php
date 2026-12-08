@@ -18,6 +18,9 @@ class CampaignBannerController extends Controller
         $data = $request->validate([
             'banner_image' => [$banner ? 'nullable' : 'required', 'image', 'mimetypes:image/jpeg,image/png,image/webp', 'max:5120'],
             'alt' => ['nullable', 'string', 'max:255'],
+            'link_url' => ['nullable', 'url:http,https', 'max:2048'],
+            'mobile_image' => ['nullable', 'image', 'mimetypes:image/jpeg,image/png,image/webp', 'max:5120'],
+            'remove_mobile_image' => ['sometimes', 'boolean'],
             'is_active' => ['required', 'boolean'],
         ], [
             'banner_image.required' => 'Selecciona una imagen antes de guardar.',
@@ -27,6 +30,13 @@ class CampaignBannerController extends Controller
             'banner_image.uploaded' => 'No se pudo recibir la imagen. Selecciónala nuevamente.',
         ]);
         $values = ['alt' => ($data['alt'] ?? null) ?: 'Promoción BD SOCKS', 'is_active' => $request->boolean('is_active')];
+        if ($request->exists('link_url')) $values['link_url'] = $data['link_url'] ?? null;
+        if ($request->boolean('remove_mobile_image')) $values['mobile_path'] = null;
+        if ($request->hasFile('mobile_image')) {
+            $mobilePath = $request->file('mobile_image')->storePublicly('uploads', 'public');
+            if (! $mobilePath) throw ValidationException::withMessages(['mobile_image' => 'No se pudo guardar la imagen para móviles.']);
+            $values['mobile_path'] = $mobilePath;
+        }
         if ($request->hasFile('banner_image')) {
             $path = $request->file('banner_image')->storePublicly('uploads', 'public');
             if (! $path) throw ValidationException::withMessages(['banner_image' => 'No se pudo guardar la imagen. Revisa los permisos de la carpeta de imágenes.']);

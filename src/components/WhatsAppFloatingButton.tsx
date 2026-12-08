@@ -1,3 +1,4 @@
+import SiteText from '../content/SiteText';
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
 import { faWhatsapp } from '@fortawesome/free-brands-svg-icons';
 
@@ -16,9 +17,7 @@ const WhatsAppFloatingButton = () => {
     >
       <FontAwesomeIcon icon={faWhatsapp} size="2xl" />
 
-      <span className="absolute right-[110%] mr-2 top-1/2 -translate-y-1/2 bg-white text-[#1A1A1A] px-4 py-2 rounded-xl text-sm font-bold shadow-2xl opacity-0 group-hover:opacity-100 transition-all duration-300 whitespace-nowrap pointer-events-none translate-x-4 group-hover:translate-x-0">
-        ¿En qué podemos ayudarte?
-      </span>
+      <span className="absolute right-[110%] mr-2 top-1/2 -translate-y-1/2 bg-white text-[#1A1A1A] px-4 py-2 rounded-xl text-sm font-bold shadow-2xl opacity-0 group-hover:opacity-100 transition-all duration-300 whitespace-nowrap pointer-events-none translate-x-4 group-hover:translate-x-0"><SiteText id="WhatsAppFloatingButton.text_1" /></span>
     </a>
   );
 };

@@ -1,3 +1,5 @@
+> **Actualizacion de la tienda existente en cPanel:** usa [ACTUALIZAR-BDECOSTORE.md](ACTUALIZAR-BDECOSTORE.md), con las rutas reales y CRON sin terminal. No uses el SQL ni los ZIP de instalacion inicial para actualizar.
+
 # Publicar BD SOCKS en cPanel sin terminal
 
 Este paquete sirve React y Laravel en **el mismo dominio**: la web en `/`, el catálogo en `/catalogo`, el panel en `/admin` y los datos en `/api/content`. Todos los pasos del hosting se hacen con cPanel, el Administrador de archivos y phpMyAdmin. No necesitas ejecutar Composer, npm, Artisan ni `storage:link` en el servidor.

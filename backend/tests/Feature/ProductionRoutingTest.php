@@ -15,6 +15,7 @@ class ProductionRoutingTest extends TestCase
         $this->app->usePublicPath($disk->path(''));
         $this->get('/')->assertOk()->assertHeader('Content-Type', 'text/html; charset=utf-8');
         $this->get('/catalogo')->assertOk();
+        $this->get('/ayuda')->assertOk();
         $this->get('/missing-page')->assertNotFound();
         $this->get('/api/missing')->assertNotFound();
         // Laravel's private local-disk route rejects unsigned storage requests.
