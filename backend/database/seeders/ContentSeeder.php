@@ -20,10 +20,13 @@ class ContentSeeder extends Seeder
             $filename = basename($path);
             $target = 'imported/'.$filename;
             if (! Storage::disk('public')->exists($target)) {
-                if (! is_file($source.'/'.$filename)) {
+                $original = $source.'/'.ltrim($path, '/');
+                // Support both the organized frontend and older flat import folders.
+                if (! is_file($original)) $original = $source.'/'.$filename;
+                if (! is_file($original)) {
                     throw new RuntimeException('Falta la imagen original: '.$filename.' en '.$source);
                 }
-                Storage::disk('public')->put($target, file_get_contents($source.'/'.$filename));
+                Storage::disk('public')->put($target, file_get_contents($original));
             }
             return $target;
         };

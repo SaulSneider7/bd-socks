@@ -31,7 +31,7 @@ class AdminPanelProvider extends PanelProvider
             ->path('admin')
             ->login()
             ->profile(EditProfile::class, isSimple: false)
-            ->brandName('BD SOCKS')
+            ->brandName('BD')
             ->brandLogo(fn () => view('filament.brand'))
             ->darkMode(false)
             ->sidebarCollapsibleOnDesktop()

@@ -1,7 +1,7 @@
 import { useContent } from './content/ContentContext';
 import { changeCartQuantity, removeCartItem } from './cart';
 import { useState, useEffect, useMemo } from 'react';
-import { BrowserRouter as Router, Routes, Route, useLocation } from 'react-router-dom';
+import { BrowserRouter as Router, Routes, Route, useLocation, Navigate } from 'react-router-dom';
 // Components
 import Navbar from './components/Navbar';
 import Footer from './components/Footer';
@@ -125,7 +125,7 @@ export default function App() {
     // 3. Checkout vía WhatsApp
     const handleCheckout = () => {
         const phoneNumber = "51967395991";
-        let message = "¡Hola BD SOCKS! Me gustaría realizar el siguiente pedido:\n\n";
+        let message = "¡Hola BD! Me gustaría realizar el siguiente pedido:\n\n";
 
         cart.forEach(item => {
             const sizeInfo = item.selectedSize ? ` [Talla: ${item.selectedSize}]` : "";
@@ -151,7 +151,8 @@ export default function App() {
                 <main className="flex-1" role="main">
                     <Routes>
                         <Route path="/" element={<HomePage />} />
-                        <Route path="/ayuda" element={<HelpPage />} />
+                        <Route path="/envios-y-devoluciones" element={<HelpPage />} />
+                        <Route path="/ayuda" element={<Navigate to="/envios-y-devoluciones" replace />} />
                         <Route
                             path="/catalogo"
                             element={<CatalogPage addToCart={addToCart} />}

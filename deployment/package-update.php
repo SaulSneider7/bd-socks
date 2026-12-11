@@ -7,7 +7,7 @@ if (hash_file('sha256', $root.'/backend/composer.lock') !== hash_file('sha256', 
     throw new RuntimeException('Las dependencias cambiaron: preparar vendor de produccion con Composer antes de empaquetar.');
 }
 if (! is_file($root.'/dist/index.html')) throw new RuntimeException('Compila primero el frontend.');
-$destination = __DIR__.'/updates/20261205';
+$destination = __DIR__.'/updates/20261210';
 if (! is_dir($destination)) mkdir($destination, 0775, true);
 
 function tree(ZipArchive $zip, string $source, string $prefix): void

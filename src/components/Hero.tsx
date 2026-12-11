@@ -1,4 +1,4 @@
-import SiteText from '../content/SiteText';
+import SiteText, { SiteTextBreak } from '../content/SiteText';
 import { AnimatePresence, motion } from 'framer-motion';
 import { Link } from 'react-router-dom';
 import { useEffect, useState } from 'react';
@@ -30,7 +30,7 @@ const Hero = () => {
           viewport={{ once: true }}
         >
           <span className="text-xs uppercase tracking-[0.4em] text-black/40 font-bold mb-4 block"><SiteText id="Hero.text_1" /></span>
-          <h1 className="text-6xl md:text-8xl font-serif leading-[0.9] mb-8"><SiteText id="Hero.text_2" /> <br />
+          <h1 className="text-6xl md:text-8xl font-serif leading-[0.9] mb-8"><SiteText id="Hero.text_2" /> <SiteTextBreak ids={['Hero.text_2', 'Hero.text_3']} />
             <span className="italic"><SiteText id="Hero.text_3" /></span>
           </h1>
           <p className="text-lg text-black/60 max-w-md mb-10 leading-relaxed"><SiteText id="Hero.text_4" /></p>

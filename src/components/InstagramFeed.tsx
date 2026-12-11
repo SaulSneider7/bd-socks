@@ -7,15 +7,15 @@ import { faArrowUpRightFromSquare } from "@fortawesome/free-solid-svg-icons";
 
 // SEO: Alt texts descriptivos que refuerzan el producto
 const instagramPosts = [
-    { id: 1, image: "/galeria5.webp", url: "https://www.instagram.com/p/DW9-QYBjm3c/?img_index=1", alt: "Outfits con medias premium de 200 hilos" },
-    { id: 2, image: "/instagram2.png", url: "https://www.instagram.com/p/DVrKFaoDlZx/?hl=es&img_index=3", alt: "Diseño de calcetines orgánicos BD SOCKS" },
-    { id: 3, image: "/instagram3.webp", url: "https://www.instagram.com/bdsocks.latam/", alt: "Comunidad usando medias de algodón orgánico" },
-    // { id: 4, image: "/instagram4.png", url: "https://www.instagram.com/p/DS6FhymDA47/?hl=es&img_index=3", alt: "Estilo urbano con medias de alta calidad" },
-    // { id: 5, image: "/instagram5.png", url: "https://www.instagram.com/p/DS6FhymDA47/?hl=es&img_index=4", alt: "Detalle de textura medias 200 hilos" },
-    // { id: 6, image: "/instagram6.webp", url: "https://www.instagram.com/holidayskidsoriginal", alt: "Colección exclusiva BD SOCKS" },
-    { id: 4, image: "/instagram4.webp", url: "https://www.instagram.com/p/DcZdEm1PoNt/?hl=es", alt: "Comunidad usando medias de algodón orgánico" },
-    { id: 5, image: "/instagram5.webp", url: "https://www.instagram.com/p/DcKRWsRDk-X/?hl=es&img_index=1", alt: "Comunidad usando medias de algodón orgánico" },
-    { id: 6, image: "/instagram6_2.webp", url: "https://www.instagram.com/bdsocks.latam/", alt: "Comunidad usando medias de algodón orgánico" },
+    { id: 1, image: "/images/galeria/galeria5.webp", url: "https://www.instagram.com/p/DW9-QYBjm3c/?img_index=1", alt: "Outfits con medias premium de 200 hilos" },
+    { id: 2, image: "/images/instagram/instagram2.png", url: "https://www.instagram.com/p/DVrKFaoDlZx/?hl=es&img_index=3", alt: "Diseño de calcetines orgánicos BD" },
+    { id: 3, image: "/images/instagram/instagram3.webp", url: "https://www.instagram.com/bdsocks.latam/", alt: "Comunidad usando medias de algodón orgánico" },
+    // { id: 4, image: "/images/instagram/instagram4.png", url: "https://www.instagram.com/p/DS6FhymDA47/?hl=es&img_index=3", alt: "Estilo urbano con medias de alta calidad" },
+    // { id: 5, image: "/images/instagram/instagram5.png", url: "https://www.instagram.com/p/DS6FhymDA47/?hl=es&img_index=4", alt: "Detalle de textura medias 200 hilos" },
+    // { id: 6, image: "/images/instagram/instagram6.webp", url: "https://www.instagram.com/holidayskidsoriginal", alt: "Colección exclusiva BD" },
+    { id: 4, image: "/images/instagram/instagram4.webp", url: "https://www.instagram.com/p/DcZdEm1PoNt/?hl=es", alt: "Comunidad usando medias de algodón orgánico" },
+    { id: 5, image: "/images/instagram/instagram5.webp", url: "https://www.instagram.com/p/DcKRWsRDk-X/?hl=es&img_index=1", alt: "Comunidad usando medias de algodón orgánico" },
+    { id: 6, image: "/images/instagram/instagram6_2.webp", url: "https://www.instagram.com/bdsocks.latam/", alt: "Comunidad usando medias de algodón orgánico" },
 
 
 ];
@@ -46,7 +46,7 @@ const InstagramFeed = () => {
                         rel="noopener noreferrer"
                         whileHover={{ scale: 1.05 }}
                         whileTap={{ scale: 0.95 }}
-                        title="Visitar Instagram oficial de BD SOCKS"
+                        title="Visitar Instagram oficial de BD"
                         className="inline-flex items-center gap-3 bg-gradient-to-r from-[#F58529] via-[#E1306C] to-[#833AB4] text-white px-8 py-4 rounded-full font-bold tracking-widest text-xs uppercase shadow-xl shadow-[#E1306C]/30 hover:scale-[1.02] transition-all duration-300 ring-1 ring-white/20"
                     ><SiteText id="InstagramFeed.text_6" /><FontAwesomeIcon icon={faArrowUpRightFromSquare} className="w-4 h-4" />
                     </motion.a>

@@ -21,8 +21,12 @@ class ContentController extends Controller
             'logo' => $url($location->logo), 'items' => $location->items,
         ];
 
+        $sections = SectionContent::all();
         return response()->json([
-            'texts' => (object) SectionContent::all()->flatMap(fn (SectionContent $content) =>
+            'styles' => (object) $sections->flatMap(fn (SectionContent $content) =>
+                collect($content->styles ?? [])->mapWithKeys(fn ($value, $key) => [$content->section.'.'.$key => $value])
+            )->all(),
+            'texts' => (object) $sections->flatMap(fn (SectionContent $content) =>
                 collect($content->texts)->mapWithKeys(fn ($value, $key) => [$content->section.'.'.$key => $value])
             )->all(),
             'products' => Product::where('is_active', true)->orderBy('id')->get()->map(fn (Product $product) => [

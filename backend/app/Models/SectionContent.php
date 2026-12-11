@@ -6,11 +6,11 @@ use Illuminate\Database\Eloquent\Model;
 
 class SectionContent extends Model
 {
-    protected $fillable = ['section', 'texts'];
+    protected $fillable = ['section', 'texts', 'styles'];
 
     protected function casts(): array
     {
-        return ['texts' => 'array'];
+        return ['texts' => 'array', 'styles' => 'array'];
     }
 
     public static function definitions(): array

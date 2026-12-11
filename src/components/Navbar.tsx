@@ -18,7 +18,7 @@ const Navbar = ({ cartCount, setIsCartOpen }: { cartCount: number, setIsCartOpen
     { name: 'Navbar.text_3', path: '/#about' },
     { name: 'Navbar.text_4', path: '/#gallery' },
     { name: 'Navbar.text_5', path: '/#locations' },
-    { name: 'Footer.help_link', path: '/ayuda' },
+    { name: 'Footer.help_link', path: '/envios-y-devoluciones' },
   ];
 
   const handleNav = (path: string) => {
@@ -51,7 +51,7 @@ const Navbar = ({ cartCount, setIsCartOpen }: { cartCount: number, setIsCartOpen
         >
           <img
             src={images['branding.1']?.src}
-            alt="BD SOCKS"
+            alt="BD"
             className="w-25 object-contain"
           />
         </Link>

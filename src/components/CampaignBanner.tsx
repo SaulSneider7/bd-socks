@@ -9,7 +9,7 @@ export default function CampaignBanner() {
       {banner.mobile_src && <source media="(max-width: 767px)" srcSet={banner.mobile_src} />}
       <img
         src={banner.src}
-        alt={banner.alt || 'Promoción BD SOCKS'}
+        alt={banner.alt || 'Promoción BD'}
         className={`block w-full object-cover object-center md:h-auto ${banner.mobile_src ? 'h-auto' : 'h-[clamp(200px,56vw,360px)]'}`}
         fetchPriority="high"
         decoding="async"

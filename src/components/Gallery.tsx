@@ -16,14 +16,14 @@ interface GalleryItem {
 
 // SEO: Alt texts enriquecidos con palabras clave estratégicas
 const galleryItems: GalleryItem[] = [
-    { id: 1, src: "/galeria1.webp", alt: "Medias premium BD SOCKS estilo alto en algodón orgánico", category: "Urban" },
-    { id: 2, src: "/galeria2.webp", alt: "Calcetines de vestir diseño cuadrado 200 hilos", category: "Classic" },
-    { id: 3, src: "/galeria3.webp", alt: "Tendencias en medias orgánicas de alta calidad", category: "New" },
-    { id: 4, src: "/galeria4.webp", alt: "Medias minimalistas BD SOCKS colección esencial", category: "Essential" },
-    { id: 5, src: "/galeria5.webp", alt: "Calcetines urbanos con tejido de 200 hilos", category: "Street" },
-    { id: 6, src: "/galeria6.webp", alt: "Detalle de costuras y acabado de medias premium", category: "Detail" },
-    { id: 7, src: "/galeria7.webp", alt: "Nueva colección de medias orgánicas exclusivas", category: "Limited" },
-    { id: 8, src: "/galeria8.webp", alt: "Catálogo de calcetines premium BD SOCKS", category: "Collection" },
+    { id: 1, src: "/images/galeria/galeria1.webp", alt: "Medias premium BD estilo alto en algodón orgánico", category: "Urban" },
+    { id: 2, src: "/images/galeria/galeria2.webp", alt: "Calcetines de vestir diseño cuadrado 200 hilos", category: "Classic" },
+    { id: 3, src: "/images/galeria/galeria3.webp", alt: "Tendencias en medias orgánicas de alta calidad", category: "New" },
+    { id: 4, src: "/images/galeria/galeria4.webp", alt: "Medias minimalistas BD colección esencial", category: "Essential" },
+    { id: 5, src: "/images/galeria/galeria5.webp", alt: "Calcetines urbanos con tejido de 200 hilos", category: "Street" },
+    { id: 6, src: "/images/galeria/galeria6.webp", alt: "Detalle de costuras y acabado de medias premium", category: "Detail" },
+    { id: 7, src: "/images/galeria/galeria7.webp", alt: "Nueva colección de medias orgánicas exclusivas", category: "Limited" },
+    { id: 8, src: "/images/galeria/galeria8.webp", alt: "Catálogo de calcetines premium BD", category: "Collection" },
 ];
 
 const Gallery: React.FC = () => {
@@ -119,7 +119,7 @@ const Gallery: React.FC = () => {
                                 <p className="text-[#B59410] text-xs font-medium"><SiteText id="Gallery.text_7" /></p>
                             </div>
                             <div className="w-14 h-14 rounded-2xl bg-white shadow-lg flex items-center justify-center text-2xl text-[#1A1A1A] group-hover:text-[#B59410] transition-colors duration-300">
-                                <FontAwesomeIcon icon={faInstagram} aria-label="Instagram de BD SOCKS" />
+                                <FontAwesomeIcon icon={faInstagram} aria-label="Instagram de BD" />
                             </div>
                         </a>
 

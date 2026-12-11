@@ -1,4 +1,4 @@
-import SiteText from '../content/SiteText';
+import SiteText, { SiteTextBreak } from '../content/SiteText';
 import React, { useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { motion, AnimatePresence } from 'framer-motion';
@@ -257,7 +257,7 @@ const CatalogPage = ({ addToCart }: CatalogPageProps) => {
             <Link to="/" className="inline-flex items-center text-xs uppercase tracking-widest text-[#1A1A1A]/40 font-bold mb-6 hover:text-[#1A1A1A] transition-colors">
               <FontAwesomeIcon icon={faArrowLeft} className="w-3 h-3 mr-2" /> <SiteText id="CatalogPage.text_6" /></Link>
 
-            <h1 id="catalog-main-title" className="text-5xl md:text-6xl lg:text-7xl font-serif text-[#1A1A1A] tracking-tight leading-[1.1]"><SiteText id="CatalogPage.text_7" /> <br className="hidden md:block" />
+            <h1 id="catalog-main-title" className="text-5xl md:text-6xl lg:text-7xl font-serif text-[#1A1A1A] tracking-tight leading-[1.1]"><SiteText id="CatalogPage.text_7" /> <SiteTextBreak ids={['CatalogPage.text_7', 'CatalogPage.text_8']} className="hidden md:block" />
               <span className="text-[#4A5D4E]"><SiteText id="CatalogPage.text_8" /></span>
             </h1>
 

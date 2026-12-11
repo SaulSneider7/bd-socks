@@ -29,7 +29,7 @@ class CampaignBannerController extends Controller
             'banner_image.max' => 'La imagen no puede superar los 5 MB.',
             'banner_image.uploaded' => 'No se pudo recibir la imagen. Selecciónala nuevamente.',
         ]);
-        $values = ['alt' => ($data['alt'] ?? null) ?: 'Promoción BD SOCKS', 'is_active' => $request->boolean('is_active')];
+        $values = ['alt' => ($data['alt'] ?? null) ?: 'Promoción BD', 'is_active' => $request->boolean('is_active')];
         if ($request->exists('link_url')) $values['link_url'] = $data['link_url'] ?? null;
         if ($request->boolean('remove_mobile_image')) $values['mobile_path'] = null;
         if ($request->hasFile('mobile_image')) {

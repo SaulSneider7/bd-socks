@@ -4,7 +4,7 @@ import { faWhatsapp } from '@fortawesome/free-brands-svg-icons';
 
 const WhatsAppFloatingButton = () => {
   const phoneNumber = "51967395991";
-  const message = encodeURIComponent("¡Hola BD SOCKS! Me gustaría recibir más información.");
+  const message = encodeURIComponent("¡Hola BD! Me gustaría recibir más información.");
   const whatsappUrl = `https://wa.me/${phoneNumber}?text=${message}`;
 
   return (

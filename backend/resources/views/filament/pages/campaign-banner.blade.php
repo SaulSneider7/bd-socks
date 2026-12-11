@@ -44,7 +44,7 @@
             </div>
             <div class="space-y-3">
                 <label for="banner-alt">Descripción de la imagen (opcional)</label>
-                <input id="banner-alt" name="alt" type="text" maxlength="255" value="{{ old('alt', $banner?->alt ?? 'Promoción BD SOCKS') }}" style="display:block;width:100%;padding:12px;border:1px solid #cbd5c6;border-radius:10px" />
+                <input id="banner-alt" name="alt" type="text" maxlength="255" value="{{ old('alt', $banner?->alt ?? 'Promoción BD') }}" style="display:block;width:100%;padding:12px;border:1px solid #cbd5c6;border-radius:10px" />
                 @error('alt') <p role="alert">{{ $message }}</p> @enderror
             </div>
             <div class="space-y-3">

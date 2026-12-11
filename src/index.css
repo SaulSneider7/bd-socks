@@ -1,6 +1,11 @@
 @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap');
 @import "tailwindcss";
 
+/* Empty editorial headings and overlines should not leave their margins behind. */
+:is(h1, h2, h3, h4, p, span):has(> [data-site-text]):not(:has([data-site-text]:not([data-empty]))) {
+  display: none;
+}
+
 @theme {
   --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
   --font-serif: "Playfair Display", serif;

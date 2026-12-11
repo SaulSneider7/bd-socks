@@ -5,8 +5,8 @@
   <meta charset="UTF-8" />
 
   <!-- Icons -->
-  <link rel="icon" type="image/jpeg" href="/bd_socks.jpg" />
-  <link rel="apple-touch-icon" href="/bd_socks.jpg" />
+  <link rel="icon" type="image/png" href="/images/marca/bd_logo_2026.png" />
+  <link rel="apple-touch-icon" href="/images/marca/bd_logo_2026.png" />
 
   <!-- Responsive -->
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -20,56 +20,82 @@
 
   <!-- Keywords (no muy relevantes hoy, pero OK mantenerlos) -->
   <meta name="keywords"
-    content="calcetines orgánicos, bd socks, medias algodón, calcetines sostenibles, moda ecológica, medias sin costuras, algodón certificado">
+    content="calcetines orgánicos, BD, medias algodón, calcetines sostenibles, moda ecológica, medias sin costuras, algodón certificado">
 
   <!-- URL principal del sitio -->
   <link rel="canonical" href="https://bdecostore.com/" />
 
 
-  <!-- Open Graph Facebook / WhatsApp -->
-  <meta property="og:type" content="website">
-  <meta property="og:url" content="https://bdecostore.com/">
-  <meta property="og:title" content="BD SOCKS | Medias de Algodón Orgánico">
+  <!-- Open Graph: Facebook y WhatsApp -->
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="es_PE" />
+  <meta property="og:site_name" content="BD SOCKS" />
+  <meta property="og:url" content="https://bdecostore.com/" />
+
+  <meta property="og:title" content="BD SOCKS | Medias de Algodón Orgánico" />
+
   <meta property="og:description"
-    content="Descubre las medias de algodón orgánico. El equilibrio perfecto entre elegancia, suavidad y durabilidad.">
-  <meta property="og:image" content="https://bdecostore.com/bd_socks.jpg">
-  <meta property="og:image:width" content="1200">
-  <meta property="og:image:height" content="630">
+    content="Descubre nuestras medias de algodón orgánico. El equilibrio perfecto entre elegancia, suavidad y durabilidad." />
+
+  <meta property="og:image" content="https://bdecostore.com/images/marca/bd_logo_2026.png" />
+
+  <meta property="og:image:secure_url" content="https://bdecostore.com/images/marca/bd_logo_2026.png" />
+
+  <meta property="og:image:type" content="image/png" />
+  <meta property="og:image:width" content="512" />
+  <meta property="og:image:height" content="512" />
+  <meta property="og:image:alt" content="Logo oficial de BD SOCKS" />
+
 
 
   <!-- Twitter Card -->
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:url" content="https://bdecostore.com/">
-  <meta name="twitter:title" content="BD SOCKS | Medias de Algodón Orgánico">
-  <meta name="twitter:description"
-    content="Descubre las medias de algodón orgánico elaboradas. Sofisticación y confort premium en cada paso.">
-  <meta name="twitter:image" content="https://bdecostore.com/bd_socks.jpg">
+  <meta name="twitter:card" content="summary" />
 
+  <meta name="twitter:title" content="BD SOCKS | Medias de Algodón Orgánico" />
+
+  <meta name="twitter:description" content="Sofisticación, suavidad y confort premium en cada paso." />
+
+  <meta name="twitter:image" content="https://bdecostore.com/images/marca/bd_logo_2026.png" />
+
+  <meta name="twitter:image:alt" content="Logo oficial de BD SOCKS" />
 
   <!-- Performance -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 
+  <!-- Datos estructurados: Empresa y sitio web -->
   <script type="application/ld+json">
     {
       "@context": "https://schema.org",
-      "@type": "Product",
-      "name": "BD SOCKS - Medias de Algodón Orgánico",
-      "image": [
-        "https://bdecostore.com/bd_socks.jpg"
-      ],
-      "description": "Medias de algodón orgánico, sin costuras e hipoalergénicas.",
-      "brand": {
-        "@type": "Brand",
-        "name": "BD SOCKS"
-      },
-      "offers": {
-        "@type": "Offer",
-        "url": "https://bdecostore.com/",
-        "availability": "https://schema.org/InStock"
-      }
+      "@graph": [
+        {
+          "@type": "Organization",
+          "@id": "https://bdecostore.com/#organization",
+          "name": "BD SOCKS",
+          "alternateName": "BD",
+          "url": "https://bdecostore.com/",
+          "logo": {
+            "@type": "ImageObject",
+            "url": "https://bdecostore.com/images/marca/bd_logo_2026.png",
+            "width": 512,
+            "height": 512
+          },
+          "description": "Marca de calcetines y medias de algodón orgánico."
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://bdecostore.com/#website",
+          "url": "https://bdecostore.com/",
+          "name": "BD SOCKS",
+          "alternateName": "BD",
+          "inLanguage": "es-PE",
+          "publisher": {
+            "@id": "https://bdecostore.com/#organization"
+          }
+        }
+      ]
     }
-</script>
+    </script>
 
 </head>
 
@@ -77,5 +103,3 @@
   <div id="root"></div>
   <script type="module" src="/src/main.tsx"></script>
 </body>
-
-</html>

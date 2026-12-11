@@ -32,7 +32,7 @@ export default function ContentProvider({ children }: { children: ReactNode }) {
   return (
     <main className="min-h-screen bg-[#F9F7F2] flex items-center justify-center p-8 text-center">
       <div role={error ? 'alert' : 'status'}>
-        <p className="font-serif text-3xl mb-4">BD SOCKS</p>
+        <p className="font-serif text-3xl mb-4">BD</p>
         <p>{error ? 'No pudimos cargar la página. Inténtalo de nuevo en un momento.' : 'Cargando colección…'}</p>
         {error && <button type="button" className="mt-6 bg-[#4A5D4E] text-white rounded-full px-6 py-3" onClick={() => { setError(false); setAttempt((value) => value + 1); }}>Volver a intentar</button>}
       </div>

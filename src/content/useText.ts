@@ -9,5 +9,5 @@ const defaultTexts: Record<string, string> = Object.fromEntries(
 
 export function useText() {
   const { texts } = useContent();
-  return (id: string) => texts?.[id] ?? defaultTexts[id] ?? '';
+  return (id: string) => texts && Object.hasOwn(texts, id) ? (texts[id] ?? '') : (defaultTexts[id] ?? '');
 }

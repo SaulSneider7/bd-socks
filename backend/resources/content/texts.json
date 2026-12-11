@@ -4,15 +4,21 @@
     "fields": {
       "text_1": {
         "label": "Texto: Premium Quality",
-        "value": "Premium Quality"
+        "value": "Premium Quality",
+        "optional": true,
+        "formattable": true
       },
       "text_2": {
         "label": "Título: Sofisticación",
-        "value": "Sofisticación"
+        "value": "Sofisticación",
+        "optional": true,
+        "formattable": true
       },
       "text_3": {
         "label": "Título: en cada paso.",
-        "value": "en cada paso."
+        "value": "en cada paso.",
+        "optional": true,
+        "formattable": true
       },
       "text_4": {
         "label": "Texto: Calcetines elaborados con algodón orgánico y tejido de alta de…",
@@ -44,24 +50,30 @@
         "value": "Detalle del tejido de nuestras medias de 200 hilos."
       },
       "text_2": {
-        "label": "Texto: Presentación de empaque premium BD SOCKS.",
-        "value": "Presentación de empaque premium BD SOCKS."
+        "label": "Texto: Presentación de empaque premium BD.",
+        "value": "Presentación de empaque premium BD."
       },
       "text_3": {
         "label": "Texto: Marca Peruana",
-        "value": "Marca Peruana"
+        "value": "Marca Peruana",
+        "optional": true,
+        "formattable": true
       },
       "text_4": {
         "label": "Título: Alma Peruana,",
-        "value": "Alma Peruana,"
+        "value": "Alma Peruana,",
+        "optional": true,
+        "formattable": true
       },
       "text_5": {
         "label": "Título: Diseño Europeo.",
-        "value": "Diseño Europeo."
+        "value": "Diseño Europeo.",
+        "optional": true,
+        "formattable": true
       },
       "text_6": {
-        "label": "Texto: BD SOCKS es una marca peruana de calcetines, elaborados con al…",
-        "value": "BD SOCKS es una marca peruana de calcetines, elaborados con algodón orgánico, sostenible y respetuoso con el medio ambiente, diseñados bajo los más altos estándares internacionales. Inspirados en la sofisticación del diseño europeo, ofrecemos productos reconocidos por su durabilidad y calidad superior, gracias a un tejido de alta densidad que garantiza un acabado impecable."
+        "label": "Texto: BD es una marca peruana de calcetines, elaborados con al…",
+        "value": "BD es una marca peruana de calcetines, elaborados con algodón orgánico, sostenible y respetuoso con el medio ambiente, diseñados bajo los más altos estándares internacionales. Inspirados en la sofisticación del diseño europeo, ofrecemos productos reconocidos por su durabilidad y calidad superior, gracias a un tejido de alta densidad que garantiza un acabado impecable."
       },
       "text_7": {
         "label": "Texto: Nuestros calcetines brindan comodidad, con un ajuste perfecto,…",
@@ -74,19 +86,27 @@
     "fields": {
       "text_1": {
         "label": "Texto: Calidad Sin Compromisos",
-        "value": "Calidad Sin Compromisos"
+        "value": "Calidad Sin Compromisos",
+        "optional": true,
+        "formattable": true
       },
       "text_2": {
         "label": "Título: ¿Por qué elegir nuestros",
-        "value": "¿Por qué elegir nuestros"
+        "value": "¿Por qué elegir nuestros",
+        "optional": true,
+        "formattable": true
       },
       "text_3": {
         "label": "Título: calcetines",
-        "value": "calcetines"
+        "value": "calcetines",
+        "optional": true,
+        "formattable": true
       },
       "text_4": {
         "label": "Título: Tejido de alta densidad",
-        "value": "Tejido de alta densidad"
+        "value": "Tejido de alta densidad",
+        "optional": true,
+        "formattable": true
       },
       "text_5": {
         "label": "Texto: Nuestro tejido de alta densidad proporciona una textura fina, …",
@@ -94,7 +114,9 @@
       },
       "text_6": {
         "label": "Título: Algodón Orgánico",
-        "value": "Algodón Orgánico"
+        "value": "Algodón Orgánico",
+        "optional": true,
+        "formattable": true
       },
       "text_7": {
         "label": "Texto: El",
@@ -110,7 +132,9 @@
       },
       "text_10": {
         "label": "Título: Ajuste Anatómico",
-        "value": "Ajuste Anatómico"
+        "value": "Ajuste Anatómico",
+        "optional": true,
+        "formattable": true
       },
       "text_11": {
         "label": "Texto: Diseñadas para el dia a dia y un acabado sin costuras, que pot…",
@@ -123,11 +147,15 @@
     "fields": {
       "text_1": {
         "label": "Título: Calcetines",
-        "value": "Calcetines"
+        "value": "Calcetines",
+        "optional": true,
+        "formattable": true
       },
       "text_2": {
-        "label": "Título: BD Socks",
-        "value": "BD Socks"
+        "label": "Título: BD",
+        "value": "BD",
+        "optional": true,
+        "formattable": true
       },
       "text_3": {
         "label": "Botón / enlace: Ver Catálogo Completo",
@@ -144,11 +172,15 @@
     "fields": {
       "text_1": {
         "label": "Título: Calcetines para",
-        "value": "Calcetines para"
+        "value": "Calcetines para",
+        "optional": true,
+        "formattable": true
       },
       "text_2": {
         "label": "Título: Momentos Únicos",
-        "value": "Momentos Únicos"
+        "value": "Momentos Únicos",
+        "optional": true,
+        "formattable": true
       },
       "text_3": {
         "label": "Texto: Two moments. One story",
@@ -177,19 +209,25 @@
     "fields": {
       "text_1": {
         "label": "Título: La Experiencia",
-        "value": "La Experiencia"
+        "value": "La Experiencia",
+        "optional": true,
+        "formattable": true
       },
       "text_2": {
-        "label": "Título: BD SOCKS",
-        "value": "BD SOCKS"
+        "label": "Título: BD",
+        "value": "BD",
+        "optional": true,
+        "formattable": true
       },
       "text_3": {
         "label": "Texto: Lo que dicen de nuestros calcetines",
-        "value": "Lo que dicen de nuestros calcetines"
+        "value": "Lo que dicen de nuestros calcetines",
+        "optional": true,
+        "formattable": true
       },
       "text_4": {
-        "label": "Texto: Medias Premium BD SOCKS",
-        "value": "Medias Premium BD SOCKS"
+        "label": "Texto: Medias Premium BD",
+        "value": "Medias Premium BD"
       },
       "text_5": {
         "label": "Texto: , PE",
@@ -281,24 +319,32 @@
     "label": "Instagram",
     "fields": {
       "text_1": {
-        "label": "Texto: Comunidad BD SOCKS",
-        "value": "Comunidad BD SOCKS"
+        "label": "Texto: Comunidad BD",
+        "value": "Comunidad BD",
+        "optional": true,
+        "formattable": true
       },
       "text_2": {
         "label": "Título: Estilo y",
-        "value": "Estilo y"
+        "value": "Estilo y",
+        "optional": true,
+        "formattable": true
       },
       "text_3": {
         "label": "Título: Tendencia",
-        "value": "Tendencia"
+        "value": "Tendencia",
+        "optional": true,
+        "formattable": true
       },
       "text_4": {
         "label": "Título: en Calcetines",
-        "value": "en Calcetines"
+        "value": "en Calcetines",
+        "optional": true,
+        "formattable": true
       },
       "text_5": {
-        "label": "Texto: En BD Socks creemos que los pequeños detalles hacen la diferen…",
-        "value": "En BD Socks creemos que los pequeños detalles hacen la diferencia. Únete a nuestra comunidad y siéntelo tú mismo."
+        "label": "Texto: En BD creemos que los pequeños detalles hacen la diferen…",
+        "value": "En BD creemos que los pequeños detalles hacen la diferencia. Únete a nuestra comunidad y siéntelo tú mismo."
       },
       "text_6": {
         "label": "Botón / enlace: Ver en Instagram",
@@ -315,11 +361,15 @@
     "fields": {
       "text_1": {
         "label": "Texto: Encuéntranos",
-        "value": "Encuéntranos"
+        "value": "Encuéntranos",
+        "optional": true,
+        "formattable": true
       },
       "text_2": {
         "label": "Título: Puntos de Venta",
-        "value": "Puntos de Venta"
+        "value": "Puntos de Venta",
+        "optional": true,
+        "formattable": true
       },
       "text_3": {
         "label": "Texto: Punto de venta",
@@ -331,7 +381,9 @@
       },
       "text_5": {
         "label": "Texto: Visítanos",
-        "value": "Visítanos"
+        "value": "Visítanos",
+        "optional": true,
+        "formattable": true
       },
       "text_6": {
         "label": "Texto: Descubre nuestros productos de manera presencial y encuentra e…",
@@ -350,9 +402,24 @@
   "Contact": {
     "label": "Contacto",
     "fields": {
+      "address": {
+        "label": "Dirección (también se muestra en el pie de página)",
+        "value": "Lima, Perú",
+        "optional": true,
+        "help": "Se muestra en Contáctanos y en el pie de página. Déjala vacía para ocultarla en ambos lugares."
+      },
+      "address_url": {
+        "label": "Enlace de la dirección",
+        "value": "",
+        "optional": true,
+        "type": "url",
+        "help": "Pega una URL completa https:// de Google Maps u otra página. Sin enlace, la dirección se muestra solo como texto."
+      },
       "text_1": {
         "label": "Título: Contáctanos",
-        "value": "Contáctanos"
+        "value": "Contáctanos",
+        "optional": true,
+        "formattable": true
       },
       "text_2": {
         "label": "Texto: ¿Tienes alguna duda o consulta corporativa? Nuestro equipo est…",
@@ -379,8 +446,10 @@
         "value": "Instagram"
       },
       "text_8": {
-        "label": "Título: Vive la experiencia BD SOCKS",
-        "value": "Vive la experiencia BD SOCKS"
+        "label": "Título: Vive la experiencia BD",
+        "value": "Vive la experiencia BD",
+        "optional": true,
+        "formattable": true
       },
       "text_9": {
         "label": "Texto: Descubre por qué somos la elección preferida de quienes buscan…",
@@ -396,8 +465,10 @@
     "label": "Pie de página",
     "fields": {
       "text_1": {
-        "label": "Texto: BD SOCKS",
-        "value": "BD SOCKS"
+        "label": "Texto: BD",
+        "value": "BD",
+        "optional": true,
+        "formattable": true
       },
       "text_2": {
         "label": "Texto: Elevando el estándar de los calcetines a través del diseño eur…",
@@ -405,7 +476,9 @@
       },
       "text_3": {
         "label": "Título: Navegación",
-        "value": "Navegación"
+        "value": "Navegación",
+        "optional": true,
+        "formattable": true
       },
       "text_4": {
         "label": "Botón / enlace: Inicio",
@@ -425,19 +498,22 @@
       },
       "text_8": {
         "label": "Título: Sede Central",
-        "value": "Sede Central"
+        "value": "Sede Central",
+        "optional": true,
+        "formattable": true
       },
       "text_9": {
         "label": "Texto: Lima, Perú",
-        "value": "Lima, Perú"
+        "value": "Lima, Perú",
+        "hidden": true
       },
       "text_10": {
         "label": "Texto: administracion@bd-eco.com",
         "value": "administracion@bd-eco.com"
       },
       "text_11": {
-        "label": "Texto: BD SOCKS TODOS LOS DERECHOS RESERVADOS.",
-        "value": "BD SOCKS TODOS LOS DERECHOS RESERVADOS."
+        "label": "Texto: BD TODOS LOS DERECHOS RESERVADOS.",
+        "value": "BD TODOS LOS DERECHOS RESERVADOS."
       },
       "text_12": {
         "label": "Texto: BD DRY CLEAN EIRL | RUC: 20612173584",
@@ -448,8 +524,8 @@
         "value": "ELEGANTE • CALIDAD • DISEÑO"
       },
       "help_link": {
-        "label": "Enlace a la p?gina de ayuda",
-        "value": "Ayuda y consultas"
+        "label": "Enlace a envíos y devoluciones",
+        "value": "Envíos y devoluciones"
       },
       "whatsapp_link": {
         "label": "Enlace de atenci?n por WhatsApp",
@@ -486,11 +562,15 @@
       },
       "text_7": {
         "label": "Título: Catálogo",
-        "value": "Catálogo"
+        "value": "Catálogo",
+        "optional": true,
+        "formattable": true
       },
       "text_8": {
         "label": "Título: Calcetines de algodón Orgánico",
-        "value": "Calcetines de algodón Orgánico"
+        "value": "Calcetines de algodón Orgánico",
+        "optional": true,
+        "formattable": true
       },
       "text_9": {
         "label": "Texto: Explora nuestra colección de calcetines, diseñados sin costura…",
@@ -503,7 +583,9 @@
     "fields": {
       "text_1": {
         "label": "Título: Tu Carrito",
-        "value": "Tu Carrito"
+        "value": "Tu Carrito",
+        "optional": true,
+        "formattable": true
       },
       "text_2": {
         "label": "Texto: Tu carrito está vacío",
@@ -558,143 +640,118 @@
     }
   },
   "HelpPage": {
-    "label": "Ayuda y consultas",
+    "label": "Envíos y devoluciones",
     "fields": {
-      "eyebrow": {
-        "label": "Encabezado peque?o",
-        "value": "Estamos para ayudarte"
+      "page_title": {
+        "label": "Título principal",
+        "value": "Envíos y devoluciones",
+        "optional": true,
+        "formattable": true
       },
-      "title": {
-        "label": "T?tulo principal",
-        "value": "Ayuda y consultas"
+      "shipping_title": {
+        "label": "Título del envío",
+        "value": "Envío",
+        "optional": true,
+        "formattable": true
       },
-      "intro": {
-        "label": "Introducci?n",
-        "value": "Encuentra orientaci?n sobre nuestros calcetines, c?mo hacer tu pedido y c?mo contactarnos. Si necesitas ayuda con un caso particular, conversemos por WhatsApp."
+      "delivery_time": {
+        "label": "Plazo de entrega",
+        "value": "De 1 a 3 días laborables",
+        "optional": true
+      },
+      "paid_shipping": {
+        "label": "Costo del envío",
+        "value": "S/12 soles para pedidos inferiores a S/59.99",
+        "optional": true
+      },
+      "free_shipping": {
+        "label": "Envío gratuito",
+        "value": "Gratis para pedidos superiores a S/60.00",
+        "optional": true
+      },
+      "dispatch_note": {
+        "label": "Nota adicional sobre el despacho (opcional)",
+        "value": "",
+        "optional": true
+      },
+      "shipping_information_title": {
+        "label": "Título de información adicional",
+        "value": "Información adicional sobre envíos",
+        "optional": true,
+        "formattable": true
+      },
+      "administration_help": {
+        "label": "Contacto con administración",
+        "value": "Si necesitas ayuda o tienes alguna duda sobre tu envío, comunícate con administración:",
+        "optional": true
+      },
+      "admin_email": {
+        "label": "Correo de administración",
+        "value": "administracion@bd-eco.com",
+        "optional": false,
+        "type": "email"
+      },
+      "address_notice": {
+        "label": "Recomendación sobre la dirección",
+        "value": "Asegúrate de que la dirección de entrega sea correcta al realizar tu pedido. Una vez despachado, no podremos redirigir el paquete a otra dirección.",
+        "optional": true
+      },
+      "busy_period_notice": {
+        "label": "Aviso sobre temporadas de alta demanda",
+        "value": "Durante campañas, promociones o períodos de alta demanda, los pedidos pueden presentar ligeros retrasos.",
+        "optional": true
+      },
+      "tracking_notice": {
+        "label": "Información de seguimiento (opcional)",
+        "value": "",
+        "optional": true
+      },
+      "returns_title": {
+        "label": "Título de devoluciones",
+        "value": "Devoluciones",
+        "optional": true,
+        "formattable": true
+      },
+      "returns_intro": {
+        "label": "Introducción y reembolso",
+        "value": "Queremos que disfrutes tus productos BD. Si deseas devolver tu pedido, comunícate con administración indicando el motivo de tu solicitud. Ofrecemos un reembolso completo siempre que se cumplan estas condiciones:",
+        "optional": true
+      },
+      "return_condition": {
+        "label": "Estado del producto y empaque",
+        "value": "Los productos deben estar sin usar, en las mismas condiciones en que los recibiste y con su empaque original.",
+        "optional": true
+      },
+      "return_period": {
+        "label": "Plazo para devolver",
+        "value": "Debes devolver los productos dentro de los 28 días posteriores a la entrega de tu pedido.",
+        "optional": true
+      },
+      "return_instructions": {
+        "label": "Instrucciones para devolver",
+        "value": "Para iniciar una devolución, escribe al correo de administración indicado arriba. Te enviaremos las instrucciones y la dirección de devolución. Coordina con nuestro equipo antes de enviar los productos.",
+        "optional": true
+      },
+      "refund_information": {
+        "label": "Revisión y plazo del reembolso",
+        "value": "Una vez recibidos e inspeccionados los productos, te enviaremos un correo confirmando el resultado de tu solicitud. Si se aprueba, recibirás el reembolso dentro de los 7 días siguientes a la confirmación.",
+        "optional": true
+      },
+      "exchanges_title": {
+        "label": "Título de cambios",
+        "value": "Cambios",
+        "optional": true,
+        "formattable": true
+      },
+      "exchanges_information": {
+        "label": "Condiciones de cambios",
+        "value": "No ofrecemos cambios. Si necesitas otra talla o color, realiza un nuevo pedido. Para cualquier consulta, comunícate con administración.",
+        "optional": true
       },
       "back": {
         "label": "Enlace al inicio",
-        "value": "Volver al inicio"
-      },
-      "topics": {
-        "label": "T?tulo del ?ndice",
-        "value": "?Sobre qu? necesitas ayuda?"
-      },
-      "products": {
-        "label": "Categor?a: productos",
-        "value": "Tallas, materiales y cuidados"
-      },
-      "orders": {
-        "label": "Categor?a: pedidos",
-        "value": "Pedidos y env?os"
-      },
-      "changes": {
-        "label": "Categor?a: cambios",
-        "value": "Cambios y consultas sobre tu compra"
-      },
-      "website": {
-        "label": "Categor?a: sitio web",
-        "value": "Problemas con la web y comentarios"
-      },
-      "size_question": {
-        "label": "Pregunta: ?C?mo elijo mi talla?",
-        "value": "?C?mo elijo mi talla?"
-      },
-      "size_answer": {
-        "label": "Respuesta: ?C?mo elijo mi talla?",
-        "value": "Revisa las tallas disponibles en la ficha del producto antes de a?adirlo al carrito. Si tienes dudas sobre cu?l elegir, escr?benos por WhatsApp indicando el modelo y la talla de calzado que usas habitualmente. Te ayudaremos a revisar las opciones."
-      },
-      "material_question": {
-        "label": "Pregunta: ?D?nde consulto los materiales de cada modelo?",
-        "value": "?D?nde consulto los materiales de cada modelo?"
-      },
-      "material_answer": {
-        "label": "Respuesta: ?D?nde consulto los materiales de cada modelo?",
-        "value": "Consulta la informaci?n del producto en el cat?logo. Si necesitas conocer la composici?n exacta o alg?n detalle del tejido, env?anos el nombre del modelo por WhatsApp para que podamos confirmarlo antes de tu compra."
-      },
-      "care_question": {
-        "label": "Pregunta: ?C?mo cuido mis calcetines?",
-        "value": "?C?mo cuido mis calcetines?"
-      },
-      "care_answer": {
-        "label": "Respuesta: ?C?mo cuido mis calcetines?",
-        "value": "Sigue las indicaciones de lavado de la etiqueta o del empaque de tu producto. Separa las prendas por colores y evita productos o temperaturas que la etiqueta no recomiende. Si no encuentras las instrucciones, escr?benos con el nombre o una foto del modelo."
-      },
-      "buy_question": {
-        "label": "Pregunta: ?C?mo realizo un pedido?",
-        "value": "?C?mo realizo un pedido?"
-      },
-      "buy_answer": {
-        "label": "Respuesta: ?C?mo realizo un pedido?",
-        "value": "Elige tus productos en el cat?logo, selecciona la talla disponible y a??delos al carrito. Revisa las cantidades y pulsa Finalizar pedido v?a WhatsApp. Se abrir? una conversaci?n con el resumen para coordinar tu compra; a?adir productos al carrito no confirma el pedido ni realiza un cobro."
-      },
-      "shipping_question": {
-        "label": "Pregunta: ?Cu?nto cuesta el env?o y cu?ndo llegar? mi pedido?",
-        "value": "?Cu?nto cuesta el env?o y cu?ndo llegar? mi pedido?"
-      },
-      "shipping_answer": {
-        "label": "Respuesta: ?Cu?nto cuesta el env?o y cu?ndo llegar? mi pedido?",
-        "value": "Escr?benos indicando tu distrito o ciudad y los productos que deseas. Antes de confirmar la compra, consulta la cobertura, el costo y el plazo estimado para tu direcci?n. Estos datos se coordinan seg?n el destino y la disponibilidad del pedido."
-      },
-      "tracking_question": {
-        "label": "Pregunta: ?C?mo consulto el estado de mi pedido?",
-        "value": "?C?mo consulto el estado de mi pedido?"
-      },
-      "tracking_answer": {
-        "label": "Respuesta: ?C?mo consulto el estado de mi pedido?",
-        "value": "Contin?a la conversaci?n de WhatsApp en la que coordinaste tu compra. Indica tu nombre y la referencia del pedido, si la tienes, para que podamos identificarlo y ayudarte con su estado."
-      },
-      "exchange_question": {
-        "label": "Pregunta: ?C?mo consulto sobre un cambio o una devoluci?n?",
-        "value": "?C?mo consulto sobre un cambio o una devoluci?n?"
-      },
-      "exchange_answer": {
-        "label": "Respuesta: ?C?mo consulto sobre un cambio o una devoluci?n?",
-        "value": "Comun?cate por WhatsApp con la referencia de tu compra y el motivo de la consulta. Te indicaremos las condiciones aplicables y los pasos a seguir para tu caso. Antes de enviar un producto, coordina con el equipo la direcci?n y las instrucciones correspondientes."
-      },
-      "issue_question": {
-        "label": "Pregunta: ?Qu? hago si recib? un producto con alg?n inconveniente?",
-        "value": "?Qu? hago si recib? un producto con alg?n inconveniente?"
-      },
-      "issue_answer": {
-        "label": "Respuesta: ?Qu? hago si recib? un producto con alg?n inconveniente?",
-        "value": "Escr?benos por WhatsApp explicando lo ocurrido. Si es posible, adjunta fotos del producto y del empaque, junto con la referencia de tu compra. Con esa informaci?n podremos revisar el caso y orientarte sobre c?mo continuar."
-      },
-      "technical_question": {
-        "label": "Pregunta: ?Qu? hago si el cat?logo o el carrito no funcionan?",
-        "value": "?Qu? hago si el cat?logo o el carrito no funcionan?"
-      },
-      "technical_answer": {
-        "label": "Respuesta: ?Qu? hago si el cat?logo o el carrito no funcionan?",
-        "value": "Prueba recargar la p?gina y revisar tu conexi?n. Si el problema contin?a, escr?benos indicando qu? intentabas hacer, qu? dispositivo y navegador utilizas y, si es posible, una captura del error. No compartas contrase?as ni datos de pago."
-      },
-      "feedback_question": {
-        "label": "Pregunta: ?D?nde puedo dejar un comentario o sugerencia?",
-        "value": "?D?nde puedo dejar un comentario o sugerencia?"
-      },
-      "feedback_answer": {
-        "label": "Respuesta: ?D?nde puedo dejar un comentario o sugerencia?",
-        "value": "Nos interesa conocer tu experiencia. Puedes enviarnos tus comentarios por WhatsApp, tanto sobre los productos como sobre la p?gina. Cu?ntanos qu? te gust? o qu? podr?amos mejorar para que podamos revisarlo."
-      },
-      "contact_title": {
-        "label": "T?tulo del bloque de contacto",
-        "value": "?Tienes otra consulta o comentario?"
-      },
-      "contact_body": {
-        "label": "Texto del bloque de contacto",
-        "value": "Conversemos. Cu?ntanos qu? necesitas y nuestro equipo te ayudar? a encontrar la informaci?n para tu caso."
-      },
-      "contact_button": {
-        "label": "Bot?n de WhatsApp",
-        "value": "Escr?benos por WhatsApp"
-      },
-      "contact_message": {
-        "label": "Mensaje inicial de WhatsApp",
-        "value": "?Hola BD SOCKS! Vengo de la p?gina de ayuda y tengo una consulta."
-      },
-      "catalog_button": {
-        "label": "Bot?n al cat?logo",
-        "value": "Explorar el cat?logo"
+        "value": "Volver al inicio",
+        "optional": false
       }
     }
   }

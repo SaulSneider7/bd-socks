@@ -1,5 +1,6 @@
 import SiteText from '../content/SiteText';
 import { useText } from '../content/useText';
+import { useContactAddress } from '../content/useContactAddress';
 import { Link } from 'react-router-dom';
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
 import { faEnvelope, faPhone, faMapMarkerAlt } from '@fortawesome/free-solid-svg-icons';
@@ -7,6 +8,7 @@ import { faInstagram } from '@fortawesome/free-brands-svg-icons';
 
 const Footer = () => {
   const text = useText();
+  const { address, href: addressHref } = useContactAddress();
   return (
   <footer className="bg-[#1A1A1A] text-white py-20 px-6">
     <div className="max-w-7xl mx-auto">
@@ -27,7 +29,7 @@ const Footer = () => {
         <div>
           <h4 className="text-xs uppercase tracking-[0.3em] font-bold mb-8 text-[#C5A059]/60"><SiteText id="Footer.text_3" /></h4>
           <ul className="space-y-4 text-sm">
-            <li><Link to="/ayuda" className="hover:text-[#C5A059] transition-colors"><SiteText id="Footer.help_link" /></Link></li>
+            <li><Link to="/envios-y-devoluciones" className="hover:text-[#C5A059] transition-colors"><SiteText id="Footer.help_link" /></Link></li>
             <li><a href="https://wa.me/51967395991" target="_blank" rel="noopener noreferrer" className="hover:text-[#C5A059] transition-colors"><SiteText id="Footer.whatsapp_link" /></a></li>
             <li><Link to="/" className="hover:text-[#C5A059] transition-colors"><SiteText id="Footer.text_4" /></Link></li>
             <li><Link to="/catalogo" className="hover:text-[#C5A059] transition-colors"><SiteText id="Footer.text_5" /></Link></li>
@@ -39,8 +41,10 @@ const Footer = () => {
         <div>
           <h4 className="text-xs uppercase tracking-[0.3em] font-bold mb-8 text-[#C5A059]/60"><SiteText id="Footer.text_8" /></h4>
           <ul className="space-y-4 text-sm text-white/50">
-            <li className="flex items-start">
-              <FontAwesomeIcon icon={faMapMarkerAlt} className="w-4 h-4 mr-3 mt-0.5 shrink-0 text-[#C5A059]" /><SiteText id="Footer.text_9" /></li>
+            {address && <li className="flex items-start">
+              <FontAwesomeIcon icon={faMapMarkerAlt} className="w-4 h-4 mr-3 mt-0.5 shrink-0 text-[#C5A059]" />
+              {addressHref ? <a href={addressHref} target="_blank" rel="noopener noreferrer" className="hover:text-[#C5A059] whitespace-pre-line break-words">{address}</a> : <span className="whitespace-pre-line break-words">{address}</span>}
+            </li>}
             <li className="flex items-start">
               <FontAwesomeIcon icon={faPhone} className="w-4 h-4 mr-3 mt-0.5 shrink-0 text-[#C5A059]" />
               +51 967 395 991

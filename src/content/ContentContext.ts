@@ -1,4 +1,5 @@
 import { createContext, useContext } from 'react';
+import type { RichNode } from './RichTitle';
 
 export interface Product {
   id: number;
@@ -20,6 +21,7 @@ export interface StoreLocation {
 
 export interface SiteContent {
   texts?: Record<string, string>;
+  styles?: Record<string, { size?: string; weight?: string; italic?: string; decoration?: string; color?: string; document?: RichNode }>;
   products: Product[];
   heroSlides: { id: number; src: string; alt: string }[];
   images: Record<string, { src: string; alt: string; link_url?: string | null; mobile_src?: string | null }>;

@@ -2,28 +2,32 @@
 
 # Edición de títulos y textos
 
+## Dirección compartida
+
+En **Textos de secciones → Contacto → Editar textos**, configura **Dirección (también se muestra en el pie de página)** y **Enlace de la dirección**. Ambos lugares muestran la misma dirección y abren el mismo enlace en una pestaña nueva. Se admiten enlaces completos HTTP/HTTPS, incluidos Google Maps. El enlace es opcional; sin él se muestra texto. Vaciar la dirección oculta el bloque en ambos lugares. La dirección anterior del pie se conserva como valor inicial mediante la migración `2026_12_09_000003_add_contact_address.php`, incluida en los ZIP del 10 de diciembre de 2026.
+
 Entra a `/admin` y abre **Textos de secciones**. Selecciona **Editar textos** en el componente, modifica los campos y guarda. Recarga la web para ver el resultado. También hay un acceso en el inicio del panel.
 
-Se incluyen portada, historia, calidad, destacados, galería, testimonios, Instagram, tiendas, contacto, pie de página, catálogo, carrito y navegación. Los títulos con distintas tipografías se editan por fragmentos para conservar el diseño. Se admiten saltos de línea y texto plano, sin HTML; cada campo es obligatorio y permite hasta 5000 caracteres.
+Se incluyen portada, historia, calidad, destacados, galería, testimonios, Instagram, tiendas, contacto, pie de página, catálogo, carrito y navegación. Los títulos con distintas tipografías se editan por fragmentos para conservar el diseño. Se admiten saltos de línea y texto plano, sin HTML, hasta 5000 caracteres por campo.
+
+Desde la versión del 9 de diciembre de 2026, los títulos y textos superiores pueden dejarse vacíos para ocultarlos. El editor visual TipTap permite dar formato a palabras seleccionadas con negrita, cursiva, subrayado, tachado y color, y ofrece tamaños de bloque en la barra. Los botones y enlaces mantienen sus etiquetas obligatorias. TipTap utiliza la columna `styles` de esa versión; no agrega migraciones. Los ZIP finales están en `deployment/updates/20261210/`.
 
 Los nombres y descripciones de productos se siguen editando en **Productos**, las direcciones y nombres de tiendas en **Puntos de venta**, y los textos alternativos de imágenes en sus módulos actuales. El banner de campaña sigue siendo una imagen: las letras incluidas en esa imagen se cambian reemplazándola. Los campos de texto no cambian las URL de navegación ni de redes sociales. El correo visible sí actualiza su enlace de email en el mismo componente.
 
 ## Actualización de una instalación existente
 
-1. Respalda la base de datos y los archivos del hosting.
-2. Sube los cambios de `backend/app`, `backend/resources/content` y la migración `backend/database/migrations/2026_11_24_000001_create_section_contents_table.php` a sus directorios equivalentes en Laravel.
-3. Desde la carpeta privada de Laravel ejecuta `php artisan migrate --force` y `php artisan optimize:clear`.
-4. Compila React desde la raíz del proyecto con `npm run build` y sube el contenido de `dist` a la carpeta pública, conservando el `index.php`, `.htaccess` y almacenamiento del hosting.
-5. Abre `/admin/textos`, guarda un cambio y comprueba la página pública tras recargar.
-
-La migración crea únicamente `section_contents` con los textos iniciales; no reemplaza productos, imágenes ni tiendas. No importes el SQL de instalación inicial sobre una base existente. Las siguientes ejecuciones de `migrate` conservan las ediciones guardadas.
+Sigue [la guía de actualización por CRON](ACTUALIZAR-BDECOSTORE.md). Incluye respaldo, ZIP de backend, comprobación y migraciones por CRON, y ZIP de frontend. Conserva el `.env`, la APP_KEY y los archivos subidos. No importes el SQL de instalación inicial ni ejecutes seeders.
 
 El catálogo inicial de campos está en `backend/resources/content/texts.json` y también proporciona los valores de respaldo de React. Conserva las claves al cambiar etiquetas o reorganizar componentes, porque identifican los textos guardados.
 
-## Página de ayuda
+## Envíos y devoluciones
 
-La ruta `/ayuda` contiene 10 preguntas desplegables sobre productos, cuidados, pedidos, envíos, cambios, problemas con la web y comentarios. Se accede desde el pie de página y ofrece contacto por WhatsApp al número actual de la tienda.
+La ruta `/envios-y-devoluciones` reemplaza la página anterior de preguntas frecuentes. `/ayuda` redirige a la nueva ruta. Se accede desde el menú y el pie de página.
 
-En **Textos de secciones → Ayuda y consultas** se editan los títulos, preguntas, respuestas, botones y mensaje inicial de WhatsApp. Los nuevos enlaces del pie se editan en **Pie de página**. Los textos iniciales de envíos y cambios invitan a consultar condiciones por WhatsApp; el administrador puede sustituirlos por la información confirmada del negocio.
+En **Textos de secciones → Envíos y devoluciones** se editan título, plazo de envío, tarifas, recomendaciones, correo de administración, condiciones de devolución, plazos de reembolso y cambios. Los títulos conservan el editor visual; los párrafos y viñetas son editables y se pueden ocultar vaciándolos. El correo debe ser válido y su enlace se actualiza automáticamente.
 
-Para actualizar una instalación existente, sube también `backend/routes/web.php`, el catálogo `backend/resources/content/texts.json` y la migración `2026_12_03_000002_add_help_page_content.php`. Ejecuta `php artisan migrate --force` y `php artisan optimize:clear`, y publica el nuevo contenido de `dist`. La migración conserva las ediciones anteriores del pie y de ayuda; no borra contenido editorial al revertirse.
+Los valores iniciales confirmados por el usuario son: entrega de 1 a 3 días laborables, S/12 para pedidos inferiores a S/59.99 y gratis para pedidos superiores a S/60.00. Se conservaron literalmente los límites solicitados, sin introducir una regla para S/59.99 o S/60.00. Esta página informa de las condiciones: no agrega cálculos de envío al carrito.
+
+Devoluciones: productos sin usar y con empaque original, dentro de 28 días desde la entrega; reembolso completo si cumplen las condiciones, dentro de 7 días desde su aprobación. No se ofrecen cambios; para otra talla o color se realiza otro pedido. Estas condiciones fueron confirmadas por el usuario tomando como referencia la imagen proporcionada.
+
+La migración `2026_12_09_000004_add_shipping_returns_page.php` añade los campos nuevos y cambia el enlace estándar del menú/pie. Conserva las antiguas respuestas como datos archivados y no sobrescribe ediciones posteriores de los campos nuevos. Está incluida en la entrega del 10 de diciembre de 2026 junto con las rutas y el frontend compilado.

@@ -30,7 +30,7 @@ const FeaturedProducts = () => {
               itemScope
               itemType="https://schema.org/Product"
             >
-              <meta itemProp="brand" content="BD SOCKS" />
+              <meta itemProp="brand" content="BD" />
 
               <div className="rounded-[2rem] p-[1px] bg-gradient-to-b from-[#f8f6f1] via-[#e8e1d4] to-[#d8d0c2] shadow-[0_12px_35px_rgba(0,0,0,0.06)] transition-all duration-500 group-hover:-translate-y-1 group-hover:shadow-[0_18px_50px_rgba(0,0,0,0.10)]">
                 <div className="h-full rounded-[2rem] overflow-hidden bg-[#F7F3EB] flex flex-col">

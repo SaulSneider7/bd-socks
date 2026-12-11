@@ -6,7 +6,7 @@ if (PHP_SAPI !== 'cli') { http_response_code(404); exit; }
 $base = __DIR__;
 $public = dirname($base).'/bdecostore.com';
 $mode = $argv[1] ?? '--check';
-$state = $base.'/storage/app/private/update-20261205';
+$state = $base.'/storage/app/private/update-20261210';
 if (! in_array($mode, ['--check', '--run'], true)) { fwrite(STDERR, "Use --check or --run\n"); exit(1); }
 
 try {
@@ -70,6 +70,6 @@ try {
     if (file_put_contents($state.'.done', gmdate('c')) === false) throw new RuntimeException('No se pudo registrar la finalizacion.');
     echo "ACTUALIZACION COMPLETADA. Elimina el CRON y publica el frontend.\n";
 } catch (Throwable $error) {
-    fwrite(STDERR, "ERROR: ".$error->getMessage()."\nSi entro en mantenimiento, se conserva hasta revisar el error. Consulta la guia.\n");
+    fwrite(STDERR, "ERROR: ".$error->getMessage()."\n".$error->getTraceAsString()."\nSi entro en mantenimiento, se conserva hasta revisar el error. Consulta la guia.\n");
     exit(1);
 }
